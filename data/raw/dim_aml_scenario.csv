@@ -1,0 +1,8 @@
+scenario_key,scenario_code,scenario_name,description,typology,severity,go_live_date
+1,S01,Cash Structuring,Multiple cash deposits just below the THB 2M cash transaction reporting threshold,Structuring,High,2020-01-01
+2,S02,Rapid Movement of Funds,Funds received and moved out within 48 hours,Layering,Medium,2020-01-01
+3,S03,High-Risk Jurisdiction Transfer,Cross-border transfer to/from a FATF high-risk or monitored jurisdiction,Cross-border,High,2020-01-01
+4,S04,Dormant Account Reactivation,Large inflow to an account dormant for more than 12 months,Account misuse,Medium,2020-01-01
+5,S05,Mule Account Pattern,"Many small inbound PromptPay transfers from unrelated parties, swept out quickly",Mule account,High,2026-05-01
+6,S06,PEP Large Transaction,Transaction above profile by a politically exposed person,PEP,High,2020-01-01
+7,S07,Cash Activity Inconsistent With Profile,Cash turnover far above declared business profile (juristic),Profile mismatch,Medium,2020-01-01

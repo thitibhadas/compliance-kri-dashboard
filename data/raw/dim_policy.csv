@@ -1,0 +1,10 @@
+policy_key,policy_code,policy_name,policy_area,regulator,policy_owner
+1,POL-AML-01,Customer Due Diligence (KYC/CDD) Policy,AML/CFT,AMLO,Head of AML
+2,POL-AML-02,Sanctions Screening Standard,AML/CFT,AMLO,Head of AML
+3,POL-PDP-01,Personal Data Protection Policy,Data Privacy,PDPC,Data Protection Officer
+4,POL-MKT-01,Market Conduct & Fair Customer Treatment,Market Conduct,BOT,Head of Compliance Advisory
+5,POL-ITS-01,Information Security Policy,Information Security,BOT,CISO
+6,POL-COI-01,Conflict of Interest & Personal Trading,Conduct,SEC,Head of Compliance Advisory
+7,POL-ABC-01,Anti-Bribery & Corruption Policy,Conduct,Internal,Chief Compliance Officer
+8,POL-OUT-01,Outsourcing & Third-Party Risk Standard,Operational Risk,BOT,Head of Operational Risk
+9,POL-REC-01,Record Keeping & Documentation Standard,Operational Risk,Internal,Head of Operations

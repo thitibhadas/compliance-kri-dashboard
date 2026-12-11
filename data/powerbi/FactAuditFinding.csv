@@ -1,0 +1,448 @@
+﻿finding_id,engagement_code,engagement_name,source,bu_key,rating,rating_rank,issued_date,original_due_date,current_due_date,extension_count,closed_date,status,is_open,is_overdue,days_overdue,overdue_bucket,closed_late_flag
+AF-2024-0001,EA-2024-01,Loan Loss Provisioning Data,External Audit,2,Medium,2,2024-10-30,2025-01-28,2025-01-28,0,2024-12-21,Closed,0,0,,Closed,0
+AF-2024-0002,IA-2024-01,Credit Approval Process,Internal Audit,2,Medium,2,2024-10-12,2025-01-10,2025-01-10,0,2024-12-27,Closed,0,0,,Closed,0
+AF-2024-0003,IA-2024-01,Credit Approval Process,Internal Audit,2,Low,1,2024-10-12,2025-02-09,2025-02-09,0,2024-12-07,Closed,0,0,,Closed,0
+AF-2024-0004,IA-2024-01,Credit Approval Process,Internal Audit,2,High,3,2024-10-12,2024-12-11,2024-12-11,0,2024-12-08,Closed,0,0,,Closed,0
+AF-2024-0005,IA-2024-02,Collections Practice,Internal Audit,1,Low,1,2024-10-29,2025-02-26,2025-02-26,0,2025-02-03,Closed,0,0,,Closed,0
+AF-2024-0006,IA-2024-02,Collections Practice,Internal Audit,1,Medium,2,2024-10-29,2025-01-27,2025-03-28,2,2025-02-23,Closed,0,0,,Closed,1
+AF-2024-0007,IA-2024-02,Collections Practice,Internal Audit,1,Medium,2,2024-10-29,2025-01-27,2025-01-27,0,2024-12-04,Closed,0,0,,Closed,0
+AF-2024-0008,IA-2024-02,Collections Practice,Internal Audit,1,High,3,2024-10-29,2024-12-28,2024-12-28,0,2025-01-23,Closed,0,0,,Closed,1
+AF-2024-0009,IA-2024-02,Collections Practice,Internal Audit,1,Low,1,2024-10-29,2025-02-26,2025-04-27,2,2025-04-14,Closed,0,0,,Closed,1
+AF-2024-0010,IA-2024-03,Vendor Management,Internal Audit,2,Low,1,2024-10-17,2025-02-14,2025-03-16,1,2025-05-16,Closed,0,0,,Closed,1
+AF-2024-0011,IA-2024-03,Vendor Management,Internal Audit,2,Low,1,2024-10-17,2025-02-14,2025-02-14,0,2025-01-12,Closed,0,0,,Closed,0
+AF-2024-0012,IA-2024-03,Vendor Management,Internal Audit,2,Low,1,2024-10-17,2025-02-14,2025-05-15,3,2025-04-07,Closed,0,0,,Closed,1
+AF-2024-0013,IA-2024-03,Vendor Management,Internal Audit,2,Medium,2,2024-10-17,2025-01-15,2025-02-14,1,2025-02-03,Closed,0,0,,Closed,1
+AF-2024-0014,IA-2024-03,Vendor Management,Internal Audit,2,High,3,2024-10-17,2024-12-16,2025-01-15,1,2025-01-29,Closed,0,0,,Closed,1
+AF-2024-0015,EA-2024-02,Loan Loss Provisioning Data,External Audit,10,Medium,2,2024-10-28,2025-01-26,2025-01-26,0,2025-01-08,Closed,0,0,,Closed,0
+AF-2024-0016,EA-2024-02,Loan Loss Provisioning Data,External Audit,10,High,3,2024-10-28,2024-12-27,2024-12-27,0,2024-11-19,Closed,0,0,,Closed,0
+AF-2024-0017,EA-2024-02,Loan Loss Provisioning Data,External Audit,10,Medium,2,2024-10-28,2025-01-26,2025-01-26,0,2024-12-11,Closed,0,0,,Closed,0
+AF-2024-0018,EA-2024-02,Loan Loss Provisioning Data,External Audit,10,High,3,2024-10-28,2024-12-27,2024-12-27,0,2024-12-21,Closed,0,0,,Closed,0
+AF-2024-0019,EA-2024-03,IT General Controls,External Audit,9,Medium,2,2024-10-13,2025-01-11,2025-01-11,0,2024-12-02,Closed,0,0,,Closed,0
+AF-2024-0020,EA-2024-03,IT General Controls,External Audit,9,Medium,2,2024-10-13,2025-01-11,2025-01-11,0,2024-12-25,Closed,0,0,,Closed,0
+AF-2024-0021,IA-2024-04,Credit Approval Process,Internal Audit,5,Low,1,2024-11-22,2025-03-22,2025-03-22,0,2025-01-24,Closed,0,0,,Closed,0
+AF-2024-0022,IA-2024-04,Credit Approval Process,Internal Audit,5,Medium,2,2024-11-22,2025-02-20,2025-02-20,0,2025-01-26,Closed,0,0,,Closed,0
+AF-2024-0023,IA-2024-04,Credit Approval Process,Internal Audit,5,High,3,2024-11-22,2025-01-21,2025-01-21,0,2025-01-10,Closed,0,0,,Closed,0
+AF-2024-0024,IA-2024-04,Credit Approval Process,Internal Audit,5,Medium,2,2024-11-22,2025-02-20,2025-04-21,2,2025-07-13,Closed,0,0,,Closed,1
+AF-2024-0025,CT-2024-01,KYC File Quality,Compliance Testing,5,Medium,2,2024-11-02,2025-01-31,2025-01-31,0,2024-12-08,Closed,0,0,,Closed,0
+AF-2024-0026,CT-2024-01,KYC File Quality,Compliance Testing,5,Low,1,2024-11-02,2025-03-02,2025-03-02,0,2025-01-03,Closed,0,0,,Closed,0
+AF-2024-0027,CT-2024-01,KYC File Quality,Compliance Testing,5,Medium,2,2024-11-02,2025-01-31,2025-01-31,0,2024-12-23,Closed,0,0,,Closed,0
+AF-2024-0028,CT-2024-01,KYC File Quality,Compliance Testing,5,Medium,2,2024-11-02,2025-01-31,2025-01-31,0,2024-12-14,Closed,0,0,,Closed,0
+AF-2024-0029,CT-2024-01,KYC File Quality,Compliance Testing,5,High,3,2024-11-02,2025-01-01,2025-01-01,0,2024-12-19,Closed,0,0,,Closed,0
+AF-2024-0030,CT-2024-01,KYC File Quality,Compliance Testing,5,Medium,2,2024-11-02,2025-01-31,2025-01-31,0,2025-01-15,Closed,0,0,,Closed,0
+AF-2024-0031,CT-2024-02,Fee Disclosure,Compliance Testing,4,Low,1,2024-11-12,2025-03-12,2025-03-12,0,2025-05-11,Closed,0,0,,Closed,1
+AF-2024-0032,CT-2024-02,Fee Disclosure,Compliance Testing,4,Low,1,2024-11-12,2025-03-12,2025-03-12,0,2024-12-27,Closed,0,0,,Closed,0
+AF-2024-0033,CT-2024-02,Fee Disclosure,Compliance Testing,4,Medium,2,2024-11-12,2025-02-10,2025-02-10,0,2025-01-20,Closed,0,0,,Closed,0
+AF-2024-0034,CT-2024-02,Fee Disclosure,Compliance Testing,4,Low,1,2024-11-12,2025-03-12,2025-05-11,2,2025-04-19,Closed,0,0,,Closed,1
+AF-2024-0035,CT-2024-02,Fee Disclosure,Compliance Testing,4,Low,1,2024-11-12,2025-03-12,2025-03-12,0,2025-01-09,Closed,0,0,,Closed,0
+AF-2024-0036,CT-2024-02,Fee Disclosure,Compliance Testing,4,Low,1,2024-11-12,2025-03-12,2025-03-12,0,2025-01-30,Closed,0,0,,Closed,0
+AF-2024-0037,CT-2024-02,Fee Disclosure,Compliance Testing,4,Medium,2,2024-11-12,2025-02-10,2025-02-10,0,2025-02-01,Closed,0,0,,Closed,0
+AF-2024-0038,CT-2024-02,Fee Disclosure,Compliance Testing,4,Medium,2,2024-11-12,2025-02-10,2025-02-10,0,2025-01-21,Closed,0,0,,Closed,0
+AF-2024-0039,IA-2024-05,Customer Onboarding,Internal Audit,11,Medium,2,2024-11-29,2025-02-27,2025-02-27,0,2025-02-17,Closed,0,0,,Closed,0
+AF-2024-0040,IA-2024-05,Customer Onboarding,Internal Audit,11,Low,1,2024-11-29,2025-03-29,2025-06-27,3,2025-06-12,Closed,0,0,,Closed,1
+AF-2024-0041,IA-2024-05,Customer Onboarding,Internal Audit,11,Medium,2,2024-11-29,2025-02-27,2025-02-27,0,2025-01-22,Closed,0,0,,Closed,0
+AF-2024-0042,IA-2024-05,Customer Onboarding,Internal Audit,11,High,3,2024-11-29,2025-01-28,2025-01-28,0,2025-01-11,Closed,0,0,,Closed,0
+AF-2024-0043,IA-2024-05,Customer Onboarding,Internal Audit,11,Medium,2,2024-11-29,2025-02-27,2025-02-27,0,2025-01-05,Closed,0,0,,Closed,0
+AF-2024-0044,IA-2024-05,Customer Onboarding,Internal Audit,11,Medium,2,2024-11-29,2025-02-27,2025-02-27,0,2024-12-31,Closed,0,0,,Closed,0
+AF-2024-0045,CT-2024-03,Sanctions Screening Effectiveness,Compliance Testing,6,Low,1,2024-11-16,2025-03-16,2025-03-16,0,2025-01-02,Closed,0,0,,Closed,0
+AF-2024-0046,CT-2024-03,Sanctions Screening Effectiveness,Compliance Testing,6,Medium,2,2024-11-16,2025-02-14,2025-02-14,0,2024-12-19,Closed,0,0,,Closed,0
+AF-2024-0047,CT-2024-03,Sanctions Screening Effectiveness,Compliance Testing,6,Medium,2,2024-11-16,2025-02-14,2025-02-14,0,2025-01-25,Closed,0,0,,Closed,0
+AF-2024-0048,CT-2024-03,Sanctions Screening Effectiveness,Compliance Testing,6,High,3,2024-11-16,2025-01-15,2025-01-15,0,2024-12-15,Closed,0,0,,Closed,0
+AF-2024-0049,CT-2024-03,Sanctions Screening Effectiveness,Compliance Testing,6,Medium,2,2024-11-16,2025-02-14,2025-02-14,0,2024-12-27,Closed,0,0,,Closed,0
+AF-2024-0050,CT-2024-03,Sanctions Screening Effectiveness,Compliance Testing,6,Medium,2,2024-11-16,2025-02-14,2025-02-14,0,2025-02-09,Closed,0,0,,Closed,0
+AF-2024-0051,IA-2024-06,Complaint Handling,Internal Audit,4,Medium,2,2024-12-02,2025-03-02,2025-04-01,1,2025-04-21,Closed,0,0,,Closed,1
+AF-2024-0052,IA-2024-06,Complaint Handling,Internal Audit,4,Medium,2,2024-12-02,2025-03-02,2025-03-02,0,2025-01-18,Closed,0,0,,Closed,0
+AF-2024-0053,IA-2024-06,Complaint Handling,Internal Audit,4,Low,1,2024-12-02,2025-04-01,2025-04-01,0,2025-03-28,Closed,0,0,,Closed,0
+AF-2024-0054,IA-2024-07,User Access Management,Internal Audit,10,Low,1,2024-12-19,2025-04-18,2025-04-18,0,2025-02-26,Closed,0,0,,Closed,0
+AF-2024-0055,IA-2024-07,User Access Management,Internal Audit,10,High,3,2024-12-19,2025-02-17,2025-04-18,2,2025-04-13,Closed,0,0,,Closed,1
+AF-2024-0056,IA-2024-07,User Access Management,Internal Audit,10,Medium,2,2024-12-19,2025-03-19,2025-04-18,1,2025-04-23,Closed,0,0,,Closed,1
+AF-2024-0057,IA-2024-07,User Access Management,Internal Audit,10,Low,1,2024-12-19,2025-04-18,2025-04-18,0,2025-03-31,Closed,0,0,,Closed,0
+AF-2024-0058,IA-2024-07,User Access Management,Internal Audit,10,Medium,2,2024-12-19,2025-03-19,2025-03-19,0,2025-01-26,Closed,0,0,,Closed,0
+AF-2024-0059,CT-2024-04,Personal Trading Declarations,Compliance Testing,1,Low,1,2024-12-11,2025-04-10,2025-04-10,0,2025-03-11,Closed,0,0,,Closed,0
+AF-2024-0060,CT-2024-04,Personal Trading Declarations,Compliance Testing,1,Medium,2,2024-12-11,2025-03-11,2025-03-11,0,2025-01-28,Closed,0,0,,Closed,0
+AF-2024-0061,CT-2024-04,Personal Trading Declarations,Compliance Testing,1,Low,1,2024-12-11,2025-04-10,2025-04-10,0,2025-02-10,Closed,0,0,,Closed,0
+AF-2024-0062,CT-2024-04,Personal Trading Declarations,Compliance Testing,1,Medium,2,2024-12-11,2025-03-11,2025-03-11,0,2025-01-21,Closed,0,0,,Closed,0
+AF-2024-0063,CT-2024-04,Personal Trading Declarations,Compliance Testing,1,Low,1,2024-12-11,2025-04-10,2025-04-10,0,2025-03-21,Closed,0,0,,Closed,0
+AF-2024-0064,CT-2024-04,Personal Trading Declarations,Compliance Testing,1,Medium,2,2024-12-11,2025-03-11,2025-03-11,0,2025-02-24,Closed,0,0,,Closed,0
+AF-2024-0065,CT-2024-04,Personal Trading Declarations,Compliance Testing,1,Low,1,2024-12-11,2025-04-10,2025-05-10,1,2025-09-23,Closed,0,0,,Closed,1
+AF-2024-0066,CT-2024-04,Personal Trading Declarations,Compliance Testing,1,Medium,2,2024-12-11,2025-03-11,2025-03-11,0,2025-03-05,Closed,0,0,,Closed,0
+AF-2024-0067,IA-2024-08,Collections Practice,Internal Audit,4,Medium,2,2024-12-18,2025-03-18,2025-03-18,0,2025-02-12,Closed,0,0,,Closed,0
+AF-2024-0068,IA-2024-08,Collections Practice,Internal Audit,4,Medium,2,2024-12-18,2025-03-18,2025-03-18,0,2025-01-23,Closed,0,0,,Closed,0
+AF-2024-0069,IA-2024-08,Collections Practice,Internal Audit,4,Medium,2,2024-12-18,2025-03-18,2025-03-18,0,2025-02-25,Closed,0,0,,Closed,0
+AF-2024-0070,IA-2024-09,Credit Approval Process,Internal Audit,8,Low,1,2024-12-23,2025-04-22,2025-04-22,0,2025-03-01,Closed,0,0,,Closed,0
+AF-2024-0071,IA-2024-09,Credit Approval Process,Internal Audit,8,Low,1,2024-12-23,2025-04-22,2025-06-21,2,2025-06-02,Closed,0,0,,Closed,1
+AF-2024-0072,IA-2024-09,Credit Approval Process,Internal Audit,8,Low,1,2024-12-23,2025-04-22,2025-04-22,0,2025-02-20,Closed,0,0,,Closed,0
+AF-2024-0073,IA-2024-09,Credit Approval Process,Internal Audit,8,Medium,2,2024-12-23,2025-03-23,2025-03-23,0,2025-01-27,Closed,0,0,,Closed,0
+AF-2024-0074,IA-2024-09,Credit Approval Process,Internal Audit,8,Low,1,2024-12-23,2025-04-22,2025-04-22,0,2025-03-29,Closed,0,0,,Closed,0
+AF-2024-0075,IA-2024-09,Credit Approval Process,Internal Audit,8,Medium,2,2024-12-23,2025-03-23,2025-04-22,1,2025-05-11,Closed,0,0,,Closed,1
+AF-2025-0076,IA-2025-01,Credit Approval Process,Internal Audit,7,Medium,2,2025-01-21,2025-04-21,2025-04-21,0,2025-03-12,Closed,0,0,,Closed,0
+AF-2025-0077,IA-2025-01,Credit Approval Process,Internal Audit,7,Medium,2,2025-01-21,2025-04-21,2025-04-21,0,2025-04-05,Closed,0,0,,Closed,0
+AF-2025-0078,IA-2025-01,Credit Approval Process,Internal Audit,7,Low,1,2025-01-21,2025-05-21,2025-05-21,0,2025-03-28,Closed,0,0,,Closed,0
+AF-2025-0079,IA-2025-01,Credit Approval Process,Internal Audit,7,High,3,2025-01-21,2025-03-22,2025-03-22,0,2025-03-17,Closed,0,0,,Closed,0
+AF-2025-0080,IA-2025-01,Credit Approval Process,Internal Audit,7,Medium,2,2025-01-21,2025-04-21,2025-07-20,3,2025-05-29,Closed,0,0,,Closed,1
+AF-2025-0081,IA-2025-01,Credit Approval Process,Internal Audit,7,Low,1,2025-01-21,2025-05-21,2025-05-21,0,2025-03-30,Closed,0,0,,Closed,0
+AF-2025-0082,CT-2025-01,Sanctions Screening Effectiveness,Compliance Testing,3,Low,1,2025-01-13,2025-05-13,2025-05-13,0,2025-09-09,Closed,0,0,,Closed,1
+AF-2025-0083,CT-2025-01,Sanctions Screening Effectiveness,Compliance Testing,3,High,3,2025-01-13,2025-03-14,2025-03-14,0,2025-03-03,Closed,0,0,,Closed,0
+AF-2025-0084,CT-2025-01,Sanctions Screening Effectiveness,Compliance Testing,3,Medium,2,2025-01-13,2025-04-13,2025-04-13,0,2025-03-24,Closed,0,0,,Closed,0
+AF-2025-0085,CT-2025-01,Sanctions Screening Effectiveness,Compliance Testing,3,Medium,2,2025-01-13,2025-04-13,2025-04-13,0,2025-02-16,Closed,0,0,,Closed,0
+AF-2025-0086,CT-2025-01,Sanctions Screening Effectiveness,Compliance Testing,3,Medium,2,2025-01-13,2025-04-13,2025-07-12,3,2025-05-06,Closed,0,0,,Closed,1
+AF-2025-0087,CT-2025-01,Sanctions Screening Effectiveness,Compliance Testing,3,Medium,2,2025-01-13,2025-04-13,2025-04-13,0,2025-03-12,Closed,0,0,,Closed,0
+AF-2025-0088,CT-2025-01,Sanctions Screening Effectiveness,Compliance Testing,3,High,3,2025-01-13,2025-03-14,2025-03-14,0,2025-02-21,Closed,0,0,,Closed,0
+AF-2025-0089,IA-2025-02,Branch Cash Management,Internal Audit,11,Medium,2,2025-03-12,2025-06-10,2025-06-10,0,2025-05-17,Closed,0,0,,Closed,0
+AF-2025-0090,IA-2025-02,Branch Cash Management,Internal Audit,11,Low,1,2025-03-12,2025-07-10,2025-09-08,2,2025-08-09,Closed,0,0,,Closed,1
+AF-2025-0091,IA-2025-02,Branch Cash Management,Internal Audit,11,Low,1,2025-03-12,2025-07-10,2025-07-10,0,2025-06-12,Closed,0,0,,Closed,0
+AF-2025-0092,IA-2025-02,Branch Cash Management,Internal Audit,11,Low,1,2025-03-12,2025-07-10,2025-07-10,0,2025-06-23,Closed,0,0,,Closed,0
+AF-2025-0093,IA-2025-02,Branch Cash Management,Internal Audit,11,High,3,2025-03-12,2025-05-11,2025-05-11,0,2025-05-01,Closed,0,0,,Closed,0
+AF-2025-0094,IA-2025-02,Branch Cash Management,Internal Audit,11,Medium,2,2025-03-12,2025-06-10,2025-06-10,0,2025-05-09,Closed,0,0,,Closed,0
+AF-2025-0095,IA-2025-02,Branch Cash Management,Internal Audit,11,Medium,2,2025-03-12,2025-06-10,2025-06-10,0,2025-05-01,Closed,0,0,,Closed,0
+AF-2025-0096,IA-2025-02,Branch Cash Management,Internal Audit,11,Low,1,2025-03-12,2025-07-10,2025-07-10,0,2025-05-25,Closed,0,0,,Closed,0
+AF-2025-0097,IA-2025-02,Branch Cash Management,Internal Audit,11,Medium,2,2025-03-12,2025-06-10,2025-06-10,0,2025-05-20,Closed,0,0,,Closed,0
+AF-2025-0098,IA-2025-02,Branch Cash Management,Internal Audit,11,Medium,2,2025-03-12,2025-06-10,2025-09-08,3,2026-06-03,Closed,0,0,,Closed,1
+AF-2025-0099,EA-2025-01,IT General Controls,External Audit,5,Medium,2,2025-04-08,2025-07-07,2025-07-07,0,2025-05-22,Closed,0,0,,Closed,0
+AF-2025-0100,EA-2025-01,IT General Controls,External Audit,5,Medium,2,2025-04-08,2025-07-07,2025-08-06,1,2025-07-29,Closed,0,0,,Closed,1
+AF-2025-0101,EA-2025-01,IT General Controls,External Audit,5,High,3,2025-04-08,2025-06-07,2025-06-07,0,2025-06-04,Closed,0,0,,Closed,0
+AF-2025-0102,EA-2025-01,IT General Controls,External Audit,5,Medium,2,2025-04-08,2025-07-07,2025-07-07,0,2025-06-24,Closed,0,0,,Closed,0
+AF-2025-0103,EA-2025-01,IT General Controls,External Audit,5,Low,1,2025-04-08,2025-08-06,2025-08-06,0,2025-07-22,Closed,0,0,,Closed,0
+AF-2025-0104,EA-2025-01,IT General Controls,External Audit,5,Medium,2,2025-04-08,2025-07-07,2025-08-06,1,2025-08-27,Closed,0,0,,Closed,1
+AF-2025-0105,EA-2025-01,IT General Controls,External Audit,5,Low,1,2025-04-08,2025-08-06,2025-08-06,0,2025-06-05,Closed,0,0,,Closed,0
+AF-2025-0106,IA-2025-03,Customer Onboarding,Internal Audit,3,Medium,2,2025-04-26,2025-07-25,2025-07-25,0,2025-06-06,Closed,0,0,,Closed,0
+AF-2025-0107,IA-2025-03,Customer Onboarding,Internal Audit,3,Medium,2,2025-04-26,2025-07-25,2025-07-25,0,2025-05-30,Closed,0,0,,Closed,0
+AF-2025-0108,IA-2025-03,Customer Onboarding,Internal Audit,3,Medium,2,2025-04-26,2025-07-25,2025-08-24,1,2025-11-14,Closed,0,0,,Closed,1
+AF-2025-0109,IA-2025-03,Customer Onboarding,Internal Audit,3,High,3,2025-04-26,2025-06-25,2025-06-25,0,2025-06-19,Closed,0,0,,Closed,0
+AF-2025-0110,IA-2025-03,Customer Onboarding,Internal Audit,3,Low,1,2025-04-26,2025-08-24,2025-08-24,0,2025-07-26,Closed,0,0,,Closed,0
+AF-2025-0111,IA-2025-03,Customer Onboarding,Internal Audit,3,Low,1,2025-04-26,2025-08-24,2025-08-24,0,2025-07-18,Closed,0,0,,Closed,0
+AF-2025-0112,IA-2025-03,Customer Onboarding,Internal Audit,3,Low,1,2025-04-26,2025-08-24,2025-08-24,0,2025-06-20,Closed,0,0,,Closed,0
+AF-2025-0113,IA-2025-03,Customer Onboarding,Internal Audit,3,Medium,2,2025-04-26,2025-07-25,2025-07-25,0,2025-06-24,Closed,0,0,,Closed,0
+AF-2025-0114,IA-2025-03,Customer Onboarding,Internal Audit,3,Medium,2,2025-04-26,2025-07-25,2025-07-25,0,2025-05-28,Closed,0,0,,Closed,0
+AF-2025-0115,IA-2025-04,Branch Cash Management,Internal Audit,11,Low,1,2025-04-14,2025-08-12,2025-08-12,0,2025-07-13,Closed,0,0,,Closed,0
+AF-2025-0116,IA-2025-04,Branch Cash Management,Internal Audit,11,Low,1,2025-04-14,2025-08-12,2025-09-11,1,2025-10-17,Closed,0,0,,Closed,1
+AF-2025-0117,IA-2025-04,Branch Cash Management,Internal Audit,11,High,3,2025-04-14,2025-06-13,2025-06-13,0,2025-05-26,Closed,0,0,,Closed,0
+AF-2025-0118,IA-2025-05,Complaint Handling,Internal Audit,2,Low,1,2025-05-13,2025-09-10,2025-09-10,0,2025-06-25,Closed,0,0,,Closed,0
+AF-2025-0119,IA-2025-05,Complaint Handling,Internal Audit,2,Medium,2,2025-05-13,2025-08-11,2025-08-11,0,2025-08-02,Closed,0,0,,Closed,0
+AF-2025-0120,IA-2025-05,Complaint Handling,Internal Audit,2,Low,1,2025-05-13,2025-09-10,2025-09-10,0,2025-08-11,Closed,0,0,,Closed,0
+AF-2025-0121,IA-2025-05,Complaint Handling,Internal Audit,2,Medium,2,2025-05-13,2025-08-11,2025-08-11,0,2025-11-22,Closed,0,0,,Closed,1
+AF-2025-0122,IA-2025-05,Complaint Handling,Internal Audit,2,Low,1,2025-05-13,2025-09-10,2025-09-10,0,2025-08-23,Closed,0,0,,Closed,0
+AF-2025-0123,IA-2025-05,Complaint Handling,Internal Audit,2,High,3,2025-05-13,2025-07-12,2025-07-12,0,2025-06-15,Closed,0,0,,Closed,0
+AF-2025-0124,IA-2025-05,Complaint Handling,Internal Audit,2,Medium,2,2025-05-13,2025-08-11,2025-08-11,0,2025-06-24,Closed,0,0,,Closed,0
+AF-2025-0125,IA-2025-05,Complaint Handling,Internal Audit,2,Low,1,2025-05-13,2025-09-10,2025-09-10,0,2025-07-16,Closed,0,0,,Closed,0
+AF-2025-0126,IA-2025-05,Complaint Handling,Internal Audit,2,Medium,2,2025-05-13,2025-08-11,2025-08-11,0,2025-07-25,Closed,0,0,,Closed,0
+AF-2025-0127,IA-2025-05,Complaint Handling,Internal Audit,2,Medium,2,2025-05-13,2025-08-11,2025-08-11,0,2025-06-27,Closed,0,0,,Closed,0
+AF-2025-0128,IA-2025-06,Branch Cash Management,Internal Audit,4,High,3,2025-05-11,2025-07-10,2025-07-10,0,2025-06-14,Closed,0,0,,Closed,0
+AF-2025-0129,IA-2025-06,Branch Cash Management,Internal Audit,4,Medium,2,2025-05-11,2025-08-09,2025-08-09,0,2025-06-26,Closed,0,0,,Closed,0
+AF-2025-0130,IA-2025-06,Branch Cash Management,Internal Audit,4,Medium,2,2025-05-11,2025-08-09,2025-08-09,0,2025-07-03,Closed,0,0,,Closed,0
+AF-2025-0131,IA-2025-06,Branch Cash Management,Internal Audit,4,Medium,2,2025-05-11,2025-08-09,2025-08-09,0,2025-07-06,Closed,0,0,,Closed,0
+AF-2025-0132,IA-2025-06,Branch Cash Management,Internal Audit,4,Low,1,2025-05-11,2025-09-08,2025-12-07,3,2025-10-08,Closed,0,0,,Closed,1
+AF-2025-0133,IA-2025-06,Branch Cash Management,Internal Audit,4,Low,1,2025-05-11,2025-09-08,2025-09-08,0,2025-07-28,Closed,0,0,,Closed,0
+AF-2025-0134,IA-2025-07,Collections Practice,Internal Audit,1,Medium,2,2025-05-07,2025-08-05,2025-10-04,2,2025-08-18,Closed,0,0,,Closed,1
+AF-2025-0135,IA-2025-07,Collections Practice,Internal Audit,1,Low,1,2025-05-07,2025-09-04,2025-09-04,0,2025-06-23,Closed,0,0,,Closed,0
+AF-2025-0136,IA-2025-07,Collections Practice,Internal Audit,1,Low,1,2025-05-07,2025-09-04,2025-09-04,0,2025-07-25,Closed,0,0,,Closed,0
+AF-2025-0137,IA-2025-07,Collections Practice,Internal Audit,1,Low,1,2025-05-07,2025-09-04,2025-09-04,0,2025-06-29,Closed,0,0,,Closed,0
+AF-2025-0138,IA-2025-07,Collections Practice,Internal Audit,1,Medium,2,2025-05-07,2025-08-05,2025-10-04,2,2025-09-18,Closed,0,0,,Closed,1
+AF-2025-0139,IA-2025-07,Collections Practice,Internal Audit,1,Medium,2,2025-05-07,2025-08-05,2025-08-05,0,2025-07-21,Closed,0,0,,Closed,0
+AF-2025-0140,IA-2025-07,Collections Practice,Internal Audit,1,High,3,2025-05-07,2025-07-06,2025-07-06,0,2025-06-11,Closed,0,0,,Closed,0
+AF-2025-0141,IA-2025-07,Collections Practice,Internal Audit,1,Low,1,2025-05-07,2025-09-04,2025-09-04,0,2025-08-21,Closed,0,0,,Closed,0
+AF-2025-0142,IA-2025-07,Collections Practice,Internal Audit,1,Medium,2,2025-05-07,2025-08-05,2025-08-05,0,2025-07-06,Closed,0,0,,Closed,0
+AF-2025-0143,IA-2025-07,Collections Practice,Internal Audit,1,Medium,2,2025-05-07,2025-08-05,2025-08-05,0,2025-06-14,Closed,0,0,,Closed,0
+AF-2025-0144,IA-2025-07,Collections Practice,Internal Audit,1,High,3,2025-05-07,2025-07-06,2025-09-04,2,2025-08-06,Closed,0,0,,Closed,1
+AF-2025-0145,IA-2025-07,Collections Practice,Internal Audit,1,Low,1,2025-05-07,2025-09-04,2025-09-04,0,2025-07-11,Closed,0,0,,Closed,0
+AF-2025-0146,IA-2025-07,Collections Practice,Internal Audit,1,Medium,2,2025-05-07,2025-08-05,2025-08-05,0,2025-07-17,Closed,0,0,,Closed,0
+AF-2025-0147,IA-2025-07,Collections Practice,Internal Audit,1,Low,1,2025-05-07,2025-09-04,2025-09-04,0,2025-08-07,Closed,0,0,,Closed,0
+AF-2025-0148,IA-2025-08,Complaint Handling,Internal Audit,7,Low,1,2025-05-04,2025-09-01,2025-09-01,0,2025-07-04,Closed,0,0,,Closed,0
+AF-2025-0149,IA-2025-08,Complaint Handling,Internal Audit,7,Medium,2,2025-05-04,2025-08-02,2025-08-02,0,2025-06-13,Closed,0,0,,Closed,0
+AF-2025-0150,IA-2025-08,Complaint Handling,Internal Audit,7,Medium,2,2025-05-04,2025-08-02,2025-08-02,0,2025-06-17,Closed,0,0,,Closed,0
+AF-2025-0151,IA-2025-08,Complaint Handling,Internal Audit,7,Medium,2,2025-05-04,2025-08-02,2025-08-02,0,2025-07-13,Closed,0,0,,Closed,0
+AF-2025-0152,IA-2025-08,Complaint Handling,Internal Audit,7,Low,1,2025-05-04,2025-09-01,2025-09-01,0,2025-07-17,Closed,0,0,,Closed,0
+AF-2025-0153,IA-2025-08,Complaint Handling,Internal Audit,7,High,3,2025-05-04,2025-07-03,2025-09-01,2,2025-07-17,Closed,0,0,,Closed,1
+AF-2025-0154,EA-2025-02,IT General Controls,External Audit,7,High,3,2025-05-26,2025-07-25,2025-07-25,0,2025-07-10,Closed,0,0,,Closed,0
+AF-2025-0155,EA-2025-02,IT General Controls,External Audit,7,Low,1,2025-05-26,2025-09-23,2025-09-23,0,2025-07-13,Closed,0,0,,Closed,0
+AF-2025-0156,IA-2025-09,Branch Cash Management,Internal Audit,10,Medium,2,2025-05-29,2025-08-27,2025-10-26,2,2026-01-25,Closed,0,0,,Closed,1
+AF-2025-0157,IA-2025-09,Branch Cash Management,Internal Audit,10,Medium,2,2025-05-29,2025-08-27,2025-10-26,2,2025-09-07,Closed,0,0,,Closed,1
+AF-2025-0158,IA-2025-09,Branch Cash Management,Internal Audit,10,Medium,2,2025-05-29,2025-08-27,2025-08-27,0,2025-07-18,Closed,0,0,,Closed,0
+AF-2025-0159,CT-2025-02,Personal Trading Declarations,Compliance Testing,13,High,3,2025-06-22,2025-08-21,2025-10-20,2,2025-09-08,Closed,0,0,,Closed,1
+AF-2025-0160,CT-2025-02,Personal Trading Declarations,Compliance Testing,13,Low,1,2025-06-22,2025-10-20,2025-10-20,0,2025-09-06,Closed,0,0,,Closed,0
+AF-2025-0161,CT-2025-02,Personal Trading Declarations,Compliance Testing,13,Medium,2,2025-06-22,2025-09-20,2025-09-20,0,2025-08-29,Closed,0,0,,Closed,0
+AF-2025-0162,CT-2025-02,Personal Trading Declarations,Compliance Testing,13,Medium,2,2025-06-22,2025-09-20,2025-09-20,0,2025-07-24,Closed,0,0,,Closed,0
+AF-2025-0163,CT-2025-02,Personal Trading Declarations,Compliance Testing,13,High,3,2025-06-22,2025-08-21,2025-08-21,0,2025-07-31,Closed,0,0,,Closed,0
+AF-2025-0164,CT-2025-02,Personal Trading Declarations,Compliance Testing,13,Low,1,2025-06-22,2025-10-20,2025-10-20,0,2025-08-05,Closed,0,0,,Closed,0
+AF-2025-0165,CT-2025-02,Personal Trading Declarations,Compliance Testing,13,Medium,2,2025-06-22,2025-09-20,2025-11-19,2,2025-11-22,Closed,0,0,,Closed,1
+AF-2025-0166,CT-2025-02,Personal Trading Declarations,Compliance Testing,13,Medium,2,2025-06-22,2025-09-20,2025-09-20,0,2025-08-13,Closed,0,0,,Closed,0
+AF-2025-0167,EA-2025-03,IT General Controls,External Audit,1,Medium,2,2025-07-01,2025-09-29,2025-09-29,0,2025-08-28,Closed,0,0,,Closed,0
+AF-2025-0168,EA-2025-03,IT General Controls,External Audit,1,Medium,2,2025-07-01,2025-09-29,2025-09-29,0,2025-09-22,Closed,0,0,,Closed,0
+AF-2025-0169,EA-2025-03,IT General Controls,External Audit,1,Low,1,2025-07-01,2025-10-29,2025-10-29,0,2025-08-22,Closed,0,0,,Closed,0
+AF-2025-0170,EA-2025-03,IT General Controls,External Audit,1,Medium,2,2025-07-01,2025-09-29,2025-09-29,0,2025-08-23,Closed,0,0,,Closed,0
+AF-2025-0171,EA-2025-03,IT General Controls,External Audit,1,Low,1,2025-07-01,2025-10-29,2025-12-28,2,2025-12-20,Closed,0,0,,Closed,1
+AF-2025-0172,IA-2025-10,Vendor Management,Internal Audit,12,Medium,2,2025-07-10,2025-10-08,2025-10-08,0,2025-08-15,Closed,0,0,,Closed,0
+AF-2025-0173,IA-2025-10,Vendor Management,Internal Audit,12,Low,1,2025-07-10,2025-11-07,2025-11-07,0,2025-09-22,Closed,0,0,,Closed,0
+AF-2025-0174,IA-2025-10,Vendor Management,Internal Audit,12,Medium,2,2025-07-10,2025-10-08,2025-10-08,0,2025-09-24,Closed,0,0,,Closed,0
+AF-2025-0175,IA-2025-10,Vendor Management,Internal Audit,12,Medium,2,2025-07-10,2025-10-08,2025-10-08,0,2025-08-19,Closed,0,0,,Closed,0
+AF-2025-0176,IA-2025-10,Vendor Management,Internal Audit,12,Medium,2,2025-07-10,2025-10-08,2025-10-08,0,2025-08-14,Closed,0,0,,Closed,0
+AF-2025-0177,IA-2025-10,Vendor Management,Internal Audit,12,High,3,2025-07-10,2025-09-08,2025-09-08,0,2025-08-12,Closed,0,0,,Closed,0
+AF-2025-0178,CT-2025-03,PDPA Consent Records,Compliance Testing,10,Medium,2,2025-07-05,2025-10-03,2025-10-03,0,2025-08-21,Closed,0,0,,Closed,0
+AF-2025-0179,CT-2025-03,PDPA Consent Records,Compliance Testing,10,Low,1,2025-07-05,2025-11-02,2025-11-02,0,2025-10-28,Closed,0,0,,Closed,0
+AF-2025-0180,CT-2025-03,PDPA Consent Records,Compliance Testing,10,Medium,2,2025-07-05,2025-10-03,2025-10-03,0,2025-09-05,Closed,0,0,,Closed,0
+AF-2025-0181,CT-2025-03,PDPA Consent Records,Compliance Testing,10,Low,1,2025-07-05,2025-11-02,2025-12-02,1,2025-12-01,Closed,0,0,,Closed,1
+AF-2025-0182,CT-2025-03,PDPA Consent Records,Compliance Testing,10,Medium,2,2025-07-05,2025-10-03,2025-10-03,0,2025-09-01,Closed,0,0,,Closed,0
+AF-2025-0183,CT-2025-03,PDPA Consent Records,Compliance Testing,10,Low,1,2025-07-05,2025-11-02,2025-11-02,0,2025-10-01,Closed,0,0,,Closed,0
+AF-2025-0184,CT-2025-03,PDPA Consent Records,Compliance Testing,10,Low,1,2025-07-05,2025-11-02,2025-11-02,0,2025-10-01,Closed,0,0,,Closed,0
+AF-2025-0185,CT-2025-03,PDPA Consent Records,Compliance Testing,10,Low,1,2025-07-05,2025-11-02,2025-11-02,0,2025-10-10,Closed,0,0,,Closed,0
+AF-2025-0186,EA-2025-04,IT General Controls,External Audit,12,Low,1,2025-07-01,2025-10-29,2025-10-29,0,2025-10-24,Closed,0,0,,Closed,0
+AF-2025-0187,EA-2025-04,IT General Controls,External Audit,12,High,3,2025-07-01,2025-08-30,2025-08-30,0,2025-08-13,Closed,0,0,,Closed,0
+AF-2025-0188,EA-2025-04,IT General Controls,External Audit,12,Medium,2,2025-07-01,2025-09-29,2025-10-29,1,2025-11-14,Closed,0,0,,Closed,1
+AF-2025-0189,EA-2025-04,IT General Controls,External Audit,12,Low,1,2025-07-01,2025-10-29,2025-10-29,0,2025-10-08,Closed,0,0,,Closed,0
+AF-2025-0190,EA-2025-05,Loan Loss Provisioning Data,External Audit,2,High,3,2025-07-01,2025-08-30,2025-09-29,1,2025-10-15,Closed,0,0,,Closed,1
+AF-2025-0191,EA-2025-05,Loan Loss Provisioning Data,External Audit,2,Medium,2,2025-07-01,2025-09-29,2025-09-29,0,2025-09-21,Closed,0,0,,Closed,0
+AF-2025-0192,EA-2025-05,Loan Loss Provisioning Data,External Audit,2,Medium,2,2025-07-01,2025-09-29,2025-09-29,0,2025-08-09,Closed,0,0,,Closed,0
+AF-2025-0193,EA-2025-05,Loan Loss Provisioning Data,External Audit,2,Medium,2,2025-07-01,2025-09-29,2025-09-29,0,2025-09-09,Closed,0,0,,Closed,0
+AF-2025-0194,IA-2025-11,Vendor Management,Internal Audit,2,High,3,2025-08-17,2025-10-16,2025-10-16,0,2025-09-20,Closed,0,0,,Closed,0
+AF-2025-0195,IA-2025-11,Vendor Management,Internal Audit,2,Medium,2,2025-08-17,2025-11-15,2025-11-15,0,2025-10-21,Closed,0,0,,Closed,0
+AF-2025-0196,IA-2025-11,Vendor Management,Internal Audit,2,Medium,2,2025-08-17,2025-11-15,2025-11-15,0,2025-11-05,Closed,0,0,,Closed,0
+AF-2025-0197,IA-2025-12,Branch Cash Management,Internal Audit,9,Medium,2,2025-08-26,2025-11-24,2025-11-24,0,2025-09-29,Closed,0,0,,Closed,0
+AF-2025-0198,IA-2025-12,Branch Cash Management,Internal Audit,9,Low,1,2025-08-26,2025-12-24,2025-12-24,0,2025-12-12,Closed,0,0,,Closed,0
+AF-2025-0199,IA-2025-12,Branch Cash Management,Internal Audit,9,Medium,2,2025-08-26,2025-11-24,2026-01-23,2,2026-01-23,Closed,0,0,,Closed,1
+AF-2025-0200,IA-2025-12,Branch Cash Management,Internal Audit,9,Medium,2,2025-08-26,2025-11-24,2025-11-24,0,2025-10-27,Closed,0,0,,Closed,0
+AF-2025-0201,IA-2025-12,Branch Cash Management,Internal Audit,9,Medium,2,2025-08-26,2025-11-24,2025-11-24,0,2025-11-11,Closed,0,0,,Closed,0
+AF-2025-0202,IA-2025-13,Complaint Handling,Internal Audit,7,Medium,2,2025-08-18,2025-11-16,2025-11-16,0,2025-10-10,Closed,0,0,,Closed,0
+AF-2025-0203,IA-2025-13,Complaint Handling,Internal Audit,7,Low,1,2025-08-18,2025-12-16,2025-12-16,0,2025-11-14,Closed,0,0,,Closed,0
+AF-2025-0204,IA-2025-13,Complaint Handling,Internal Audit,7,Low,1,2025-08-18,2025-12-16,2025-12-16,0,2025-12-01,Closed,0,0,,Closed,0
+AF-2025-0205,IA-2025-13,Complaint Handling,Internal Audit,7,Low,1,2025-08-18,2025-12-16,2025-12-16,0,2025-10-28,Closed,0,0,,Closed,0
+AF-2025-0206,IA-2025-13,Complaint Handling,Internal Audit,7,Medium,2,2025-08-18,2025-11-16,2025-11-16,0,2025-10-25,Closed,0,0,,Closed,0
+AF-2025-0207,CT-2025-04,PDPA Consent Records,Compliance Testing,12,Medium,2,2025-09-16,2025-12-15,2025-12-15,0,2025-12-13,Closed,0,0,,Closed,0
+AF-2025-0208,CT-2025-04,PDPA Consent Records,Compliance Testing,12,Medium,2,2025-09-16,2025-12-15,2025-12-15,0,2025-10-20,Closed,0,0,,Closed,0
+AF-2025-0209,IA-2025-14,User Access Management,Internal Audit,12,Low,1,2025-09-11,2026-01-09,2026-01-09,0,2025-11-07,Closed,0,0,,Closed,0
+AF-2025-0210,IA-2025-14,User Access Management,Internal Audit,12,Low,1,2025-09-11,2026-01-09,2026-01-09,0,2026-01-04,Closed,0,0,,Closed,0
+AF-2025-0211,IA-2025-14,User Access Management,Internal Audit,12,Low,1,2025-09-11,2026-01-09,2026-03-10,2,2026-03-13,Closed,0,0,,Closed,1
+AF-2025-0212,IA-2025-14,User Access Management,Internal Audit,12,Low,1,2025-09-11,2026-01-09,2026-04-09,3,2026-02-02,Closed,0,0,,Closed,1
+AF-2025-0213,IA-2025-14,User Access Management,Internal Audit,12,Medium,2,2025-09-11,2025-12-10,2025-12-10,0,2025-11-30,Closed,0,0,,Closed,0
+AF-2025-0214,IA-2025-14,User Access Management,Internal Audit,12,Medium,2,2025-09-11,2025-12-10,2025-12-10,0,2025-11-10,Closed,0,0,,Closed,0
+AF-2025-0215,IA-2025-14,User Access Management,Internal Audit,12,Medium,2,2025-09-11,2025-12-10,2025-12-10,0,2025-10-29,Closed,0,0,,Closed,0
+AF-2025-0216,IA-2025-15,Collections Practice,Internal Audit,4,Medium,2,2025-10-23,2026-01-21,2026-01-21,0,2026-02-18,Closed,0,0,,Closed,1
+AF-2025-0217,IA-2025-15,Collections Practice,Internal Audit,4,High,3,2025-10-23,2025-12-22,2025-12-22,0,2026-01-26,Closed,0,0,,Closed,1
+AF-2025-0218,IA-2025-15,Collections Practice,Internal Audit,4,Low,1,2025-10-23,2026-02-20,2026-05-21,3,2026-04-29,Closed,0,0,,Closed,1
+AF-2025-0219,IA-2025-15,Collections Practice,Internal Audit,4,Medium,2,2025-10-23,2026-01-21,2026-03-22,2,2026-03-03,Closed,0,0,,Closed,1
+AF-2025-0220,IA-2025-15,Collections Practice,Internal Audit,4,Medium,2,2025-10-23,2026-01-21,2026-02-20,1,2026-03-14,Closed,0,0,,Closed,1
+AF-2025-0221,IA-2025-15,Collections Practice,Internal Audit,4,Medium,2,2025-10-23,2026-01-21,2026-01-21,0,2025-12-29,Closed,0,0,,Closed,0
+AF-2025-0222,EA-2025-06,IT General Controls,External Audit,9,Low,1,2025-10-20,2026-02-17,2026-02-17,0,2026-01-16,Closed,0,0,,Closed,0
+AF-2025-0223,EA-2025-06,IT General Controls,External Audit,9,Low,1,2025-10-20,2026-02-17,2026-02-17,0,2026-01-08,Closed,0,0,,Closed,0
+AF-2025-0224,EA-2025-06,IT General Controls,External Audit,9,High,3,2025-10-20,2025-12-19,2025-12-19,0,2025-11-12,Closed,0,0,,Closed,0
+AF-2025-0225,EA-2025-06,IT General Controls,External Audit,9,Medium,2,2025-10-20,2026-01-18,2026-01-18,0,2025-12-24,Closed,0,0,,Closed,0
+AF-2025-0226,EA-2025-06,IT General Controls,External Audit,9,Medium,2,2025-10-20,2026-01-18,2026-01-18,0,2025-12-04,Closed,0,0,,Closed,0
+AF-2025-0227,IA-2025-16,Collections Practice,Internal Audit,1,Medium,2,2025-11-25,2026-02-23,2026-02-23,0,2026-02-11,Closed,0,0,,Closed,0
+AF-2025-0228,IA-2025-16,Collections Practice,Internal Audit,1,Low,1,2025-11-25,2026-03-25,2026-03-25,0,2026-03-02,Closed,0,0,,Closed,0
+AF-2025-0229,IA-2025-16,Collections Practice,Internal Audit,1,Medium,2,2025-11-25,2026-02-23,2026-02-23,0,2026-02-16,Closed,0,0,,Closed,0
+AF-2025-0230,IA-2025-16,Collections Practice,Internal Audit,1,Medium,2,2025-11-25,2026-02-23,2026-02-23,0,2026-02-13,Closed,0,0,,Closed,0
+AF-2025-0231,IA-2025-16,Collections Practice,Internal Audit,1,Medium,2,2025-11-25,2026-02-23,2026-02-23,0,2026-02-11,Closed,0,0,,Closed,0
+AF-2025-0232,EA-2025-07,IT General Controls,External Audit,1,Medium,2,2025-11-30,2026-02-28,2026-02-28,0,2026-01-14,Closed,0,0,,Closed,0
+AF-2025-0233,EA-2025-07,IT General Controls,External Audit,1,Medium,2,2025-11-30,2026-02-28,2026-02-28,0,2026-02-04,Closed,0,0,,Closed,0
+AF-2025-0234,EA-2025-07,IT General Controls,External Audit,1,Low,1,2025-11-30,2026-03-30,2026-03-30,0,2026-02-11,Closed,0,0,,Closed,0
+AF-2025-0235,EA-2025-07,IT General Controls,External Audit,1,High,3,2025-11-30,2026-01-29,2026-01-29,0,2025-12-27,Closed,0,0,,Closed,0
+AF-2025-0236,IA-2025-17,User Access Management,Internal Audit,4,Low,1,2025-11-15,2026-03-15,2026-03-15,0,2026-03-08,Closed,0,0,,Closed,0
+AF-2025-0237,IA-2025-17,User Access Management,Internal Audit,4,Medium,2,2025-11-15,2026-02-13,2026-02-13,0,2026-04-21,Closed,0,0,,Closed,1
+AF-2025-0238,IA-2025-17,User Access Management,Internal Audit,4,Low,1,2025-11-15,2026-03-15,2026-03-15,0,2026-04-19,Closed,0,0,,Closed,1
+AF-2025-0239,IA-2025-17,User Access Management,Internal Audit,4,Low,1,2025-11-15,2026-03-15,2026-03-15,0,2026-02-03,Closed,0,0,,Closed,0
+AF-2025-0240,IA-2025-17,User Access Management,Internal Audit,4,Medium,2,2025-11-15,2026-02-13,2026-02-13,0,2026-01-26,Closed,0,0,,Closed,0
+AF-2025-0241,IA-2025-18,Complaint Handling,Internal Audit,12,Low,1,2025-11-02,2026-03-02,2026-03-02,0,2026-01-27,Closed,0,0,,Closed,0
+AF-2025-0242,IA-2025-18,Complaint Handling,Internal Audit,12,Medium,2,2025-11-02,2026-01-31,2026-01-31,0,2026-01-20,Closed,0,0,,Closed,0
+AF-2025-0243,CT-2025-05,Personal Trading Declarations,Compliance Testing,10,Medium,2,2025-12-19,2026-03-19,2026-05-18,2,2026-09-20,Closed,0,0,,Closed,1
+AF-2025-0244,CT-2025-05,Personal Trading Declarations,Compliance Testing,10,Low,1,2025-12-19,2026-04-18,2026-05-18,1,2026-06-04,Closed,0,0,,Closed,1
+AF-2025-0245,CT-2025-05,Personal Trading Declarations,Compliance Testing,10,Low,1,2025-12-19,2026-04-18,2026-06-17,2,,Open,1,1,166,Overdue 90+,
+AF-2025-0246,CT-2025-06,Product Suitability,Compliance Testing,5,Low,1,2025-12-05,2026-04-04,2026-04-04,0,2026-03-25,Closed,0,0,,Closed,0
+AF-2025-0247,CT-2025-06,Product Suitability,Compliance Testing,5,Low,1,2025-12-05,2026-04-04,2026-05-04,1,2026-04-23,Closed,0,0,,Closed,1
+AF-2025-0248,CT-2025-06,Product Suitability,Compliance Testing,5,Medium,2,2025-12-05,2026-03-05,2026-03-05,0,2026-01-26,Closed,0,0,,Closed,0
+AF-2025-0249,CT-2025-06,Product Suitability,Compliance Testing,5,Low,1,2025-12-05,2026-04-04,2026-04-04,0,2026-03-19,Closed,0,0,,Closed,0
+AF-2025-0422,BOT-2025-EXAM,AML/CFT Risk Assessment,BOT Examination,10,High,3,2025-09-19,2025-11-18,2025-12-18,1,2026-03-03,Closed,0,0,,Closed,1
+AF-2025-0423,BOT-2025-EXAM,AML/CFT Risk Assessment,BOT Examination,11,Low,1,2025-09-19,2026-01-17,2026-01-17,0,2026-07-14,Closed,0,0,,Closed,1
+AF-2025-0424,BOT-2025-EXAM,AML/CFT Risk Assessment,BOT Examination,11,High,3,2025-09-19,2025-11-18,2026-01-17,2,2025-12-10,Closed,0,0,,Closed,1
+AF-2025-0425,BOT-2025-EXAM,AML/CFT Risk Assessment,BOT Examination,13,Medium,2,2025-09-19,2025-12-18,2025-12-18,0,2026-03-14,Closed,0,0,,Closed,1
+AF-2025-0426,BOT-2025-EXAM,Transaction Monitoring Tuning,BOT Examination,13,Medium,2,2025-09-19,2025-12-18,2026-03-18,3,2026-04-20,Closed,0,0,,Closed,1
+AF-2025-0427,BOT-2025-EXAM,Transaction Monitoring Tuning,BOT Examination,12,Low,1,2025-09-19,2026-01-17,2026-04-17,3,2026-02-24,Closed,0,0,,Closed,1
+AF-2025-0428,BOT-2025-EXAM,Transaction Monitoring Tuning,BOT Examination,8,Medium,2,2025-09-19,2025-12-18,2026-01-17,1,2026-02-17,Closed,0,0,,Closed,1
+AF-2025-0429,BOT-2025-EXAM,Market Conduct - Sales Practices,BOT Examination,10,Medium,2,2025-09-19,2025-12-18,2026-03-18,3,2026-01-13,Closed,0,0,,Closed,1
+AF-2025-0430,BOT-2025-EXAM,Market Conduct - Sales Practices,BOT Examination,11,Low,1,2025-09-19,2026-01-17,2026-01-17,0,2026-03-19,Closed,0,0,,Closed,1
+AF-2025-0431,BOT-2025-EXAM,Market Conduct - Sales Practices,BOT Examination,10,High,3,2025-09-19,2025-11-18,2026-02-16,3,2026-07-29,Closed,0,0,,Closed,1
+AF-2025-0432,BOT-2025-EXAM,Market Conduct - Sales Practices,BOT Examination,11,Low,1,2025-09-19,2026-01-17,2026-02-16,1,2026-02-19,Closed,0,0,,Closed,1
+AF-2025-0433,BOT-2025-EXAM,Market Conduct - Sales Practices,BOT Examination,12,High,3,2025-09-19,2025-11-18,2025-12-18,1,2026-02-25,Closed,0,0,,Closed,1
+AF-2025-0434,BOT-2025-EXAM,IT Risk Management,BOT Examination,13,Medium,2,2025-09-19,2025-12-18,2025-12-18,0,2025-11-12,Closed,0,0,,Closed,0
+AF-2025-0435,BOT-2025-EXAM,IT Risk Management,BOT Examination,4,High,3,2025-09-19,2025-11-18,2025-11-18,0,2025-11-13,Closed,0,0,,Closed,0
+AF-2025-0436,BOT-2025-EXAM,IT Risk Management,BOT Examination,12,Low,1,2025-09-19,2026-01-17,2026-03-18,2,2026-02-19,Closed,0,0,,Closed,1
+AF-2025-0437,BOT-2025-EXAM,IT Risk Management,BOT Examination,1,Low,1,2025-09-19,2026-01-17,2026-03-18,2,2026-03-12,Closed,0,0,,Closed,1
+AF-2025-0438,BOT-2025-EXAM,IT Risk Management,BOT Examination,13,Medium,2,2025-09-19,2025-12-18,2026-02-16,2,2026-02-05,Closed,0,0,,Closed,1
+AF-2025-0439,BOT-2025-EXAM,Customer Complaint Handling,BOT Examination,8,Low,1,2025-09-19,2026-01-17,2026-01-17,0,2025-11-12,Closed,0,0,,Closed,0
+AF-2025-0440,BOT-2025-EXAM,Customer Complaint Handling,BOT Examination,13,High,3,2025-09-19,2025-11-18,2025-12-18,1,2026-01-06,Closed,0,0,,Closed,1
+AF-2025-0441,BOT-2025-EXAM,Customer Complaint Handling,BOT Examination,11,Medium,2,2025-09-19,2025-12-18,2025-12-18,0,2025-10-29,Closed,0,0,,Closed,0
+AF-2025-0442,BOT-2025-EXAM,Customer Complaint Handling,BOT Examination,13,Medium,2,2025-09-19,2025-12-18,2025-12-18,0,2025-11-13,Closed,0,0,,Closed,0
+AF-2025-0443,BOT-2025-EXAM,Customer Complaint Handling,BOT Examination,10,Medium,2,2025-09-19,2025-12-18,2025-12-18,0,2025-11-17,Closed,0,0,,Closed,0
+AF-2025-0444,BOT-2025-EXAM,Outsourcing Oversight,BOT Examination,12,Medium,2,2025-09-19,2025-12-18,2026-01-17,1,2026-02-26,Closed,0,0,,Closed,1
+AF-2025-0445,BOT-2025-EXAM,Outsourcing Oversight,BOT Examination,8,Low,1,2025-09-19,2026-01-17,2026-02-16,1,2026-03-22,Closed,0,0,,Closed,1
+AF-2025-0446,BOT-2025-EXAM,Outsourcing Oversight,BOT Examination,4,Low,1,2025-09-19,2026-01-17,2026-01-17,0,2026-03-02,Closed,0,0,,Closed,1
+AF-2025-0447,BOT-2025-EXAM,Outsourcing Oversight,BOT Examination,1,Medium,2,2025-09-19,2025-12-18,2025-12-18,0,2026-05-21,Closed,0,0,,Closed,1
+AF-2026-0250,CT-2026-01,Fee Disclosure,Compliance Testing,1,Medium,2,2026-01-22,2026-04-22,2026-04-22,0,2026-03-06,Closed,0,0,,Closed,0
+AF-2026-0251,CT-2026-01,Fee Disclosure,Compliance Testing,1,Low,1,2026-01-22,2026-05-22,2026-05-22,0,2026-03-22,Closed,0,0,,Closed,0
+AF-2026-0252,CT-2026-01,Fee Disclosure,Compliance Testing,1,Low,1,2026-01-22,2026-05-22,2026-07-21,2,2026-06-27,Closed,0,0,,Closed,1
+AF-2026-0253,CT-2026-01,Fee Disclosure,Compliance Testing,1,Medium,2,2026-01-22,2026-04-22,2026-04-22,0,2026-03-10,Closed,0,0,,Closed,0
+AF-2026-0254,IA-2026-01,Treasury Limits,Internal Audit,5,Medium,2,2026-01-19,2026-04-19,2026-04-19,0,2026-03-11,Closed,0,0,,Closed,0
+AF-2026-0255,IA-2026-01,Treasury Limits,Internal Audit,5,Medium,2,2026-01-19,2026-04-19,2026-04-19,0,2026-03-26,Closed,0,0,,Closed,0
+AF-2026-0256,IA-2026-01,Treasury Limits,Internal Audit,5,Low,1,2026-01-19,2026-05-19,2026-05-19,0,2026-03-13,Closed,0,0,,Closed,0
+AF-2026-0257,IA-2026-01,Treasury Limits,Internal Audit,5,Medium,2,2026-01-19,2026-04-19,2026-04-19,0,2026-02-23,Closed,0,0,,Closed,0
+AF-2026-0258,IA-2026-01,Treasury Limits,Internal Audit,5,High,3,2026-01-19,2026-03-20,2026-03-20,0,2026-02-09,Closed,0,0,,Closed,0
+AF-2026-0259,IA-2026-02,Customer Onboarding,Internal Audit,6,Low,1,2026-02-02,2026-06-02,2026-06-02,0,2026-03-26,Closed,0,0,,Closed,0
+AF-2026-0260,IA-2026-02,Customer Onboarding,Internal Audit,6,High,3,2026-02-02,2026-04-03,2026-04-03,0,2026-03-10,Closed,0,0,,Closed,0
+AF-2026-0261,IA-2026-02,Customer Onboarding,Internal Audit,6,Medium,2,2026-02-02,2026-05-03,2026-07-02,2,2026-05-18,Closed,0,0,,Closed,1
+AF-2026-0262,IA-2026-02,Customer Onboarding,Internal Audit,6,Medium,2,2026-02-02,2026-05-03,2026-05-03,0,2026-04-06,Closed,0,0,,Closed,0
+AF-2026-0263,IA-2026-02,Customer Onboarding,Internal Audit,6,Low,1,2026-02-02,2026-06-02,2026-06-02,0,2026-04-15,Closed,0,0,,Closed,0
+AF-2026-0264,EA-2026-01,IT General Controls,External Audit,1,Medium,2,2026-02-10,2026-05-11,2026-05-11,0,2026-05-04,Closed,0,0,,Closed,0
+AF-2026-0265,EA-2026-01,IT General Controls,External Audit,1,Medium,2,2026-02-10,2026-05-11,2026-05-11,0,2026-03-22,Closed,0,0,,Closed,0
+AF-2026-0266,EA-2026-01,IT General Controls,External Audit,1,Medium,2,2026-02-10,2026-05-11,2026-05-11,0,2026-03-25,Closed,0,0,,Closed,0
+AF-2026-0267,EA-2026-01,IT General Controls,External Audit,1,Medium,2,2026-02-10,2026-05-11,2026-05-11,0,2026-04-22,Closed,0,0,,Closed,0
+AF-2026-0268,EA-2026-01,IT General Controls,External Audit,1,Low,1,2026-02-10,2026-06-10,2026-06-10,0,2026-04-17,Closed,0,0,,Closed,0
+AF-2026-0269,IA-2026-03,Branch Cash Management,Internal Audit,10,Medium,2,2026-03-04,2026-06-02,2026-08-01,2,2026-07-12,Closed,0,0,,Closed,1
+AF-2026-0270,IA-2026-03,Branch Cash Management,Internal Audit,10,Medium,2,2026-03-04,2026-06-02,2026-06-02,0,2026-05-09,Closed,0,0,,Closed,0
+AF-2026-0271,IA-2026-03,Branch Cash Management,Internal Audit,10,Medium,2,2026-03-04,2026-06-02,2026-06-02,0,2026-04-11,Closed,0,0,,Closed,0
+AF-2026-0272,IA-2026-03,Branch Cash Management,Internal Audit,10,Low,1,2026-03-04,2026-07-02,2026-07-02,0,2026-06-17,Closed,0,0,,Closed,0
+AF-2026-0273,CT-2026-02,PDPA Consent Records,Compliance Testing,2,Medium,2,2026-03-11,2026-06-09,2026-06-09,0,2026-05-17,Closed,0,0,,Closed,0
+AF-2026-0274,CT-2026-02,PDPA Consent Records,Compliance Testing,2,Low,1,2026-03-11,2026-07-09,2026-07-09,0,2026-05-30,Closed,0,0,,Closed,0
+AF-2026-0275,CT-2026-02,PDPA Consent Records,Compliance Testing,2,Medium,2,2026-03-11,2026-06-09,2026-06-09,0,2026-05-06,Closed,0,0,,Closed,0
+AF-2026-0276,CT-2026-02,PDPA Consent Records,Compliance Testing,2,Medium,2,2026-03-11,2026-06-09,2026-06-09,0,2026-04-24,Closed,0,0,,Closed,0
+AF-2026-0277,CT-2026-02,PDPA Consent Records,Compliance Testing,2,Medium,2,2026-03-11,2026-06-09,2026-06-09,0,2026-06-05,Closed,0,0,,Closed,0
+AF-2026-0278,CT-2026-03,Fee Disclosure,Compliance Testing,10,Medium,2,2026-03-18,2026-06-16,2026-06-16,0,2026-05-28,Closed,0,0,,Closed,0
+AF-2026-0279,CT-2026-03,Fee Disclosure,Compliance Testing,10,Medium,2,2026-03-18,2026-06-16,2026-06-16,0,2026-05-20,Closed,0,0,,Closed,0
+AF-2026-0280,CT-2026-03,Fee Disclosure,Compliance Testing,10,Low,1,2026-03-18,2026-07-16,2026-10-14,3,2026-10-07,Closed,0,0,,Closed,1
+AF-2026-0281,CT-2026-03,Fee Disclosure,Compliance Testing,10,Medium,2,2026-03-18,2026-06-16,2026-07-16,1,2026-07-23,Closed,0,0,,Closed,1
+AF-2026-0282,IA-2026-04,Collections Practice,Internal Audit,10,Medium,2,2026-03-30,2026-06-28,2026-06-28,0,2026-05-09,Closed,0,0,,Closed,0
+AF-2026-0283,IA-2026-04,Collections Practice,Internal Audit,10,High,3,2026-03-30,2026-05-29,2026-05-29,0,2026-05-21,Closed,0,0,,Closed,0
+AF-2026-0284,IA-2026-04,Collections Practice,Internal Audit,10,Low,1,2026-03-30,2026-07-28,2026-07-28,0,2026-07-21,Closed,0,0,,Closed,0
+AF-2026-0285,IA-2026-04,Collections Practice,Internal Audit,10,Low,1,2026-03-30,2026-07-28,2026-07-28,0,2026-05-27,Closed,0,0,,Closed,0
+AF-2026-0286,IA-2026-04,Collections Practice,Internal Audit,10,Medium,2,2026-03-30,2026-06-28,2026-08-27,2,2026-08-10,Closed,0,0,,Closed,1
+AF-2026-0287,IA-2026-04,Collections Practice,Internal Audit,10,Low,1,2026-03-30,2026-07-28,2026-08-27,1,2026-09-08,Closed,0,0,,Closed,1
+AF-2026-0288,IA-2026-05,Vendor Management,Internal Audit,3,Medium,2,2026-03-27,2026-06-25,2026-06-25,0,2026-06-14,Closed,0,0,,Closed,0
+AF-2026-0289,IA-2026-05,Vendor Management,Internal Audit,3,Medium,2,2026-03-27,2026-06-25,2026-06-25,0,2026-05-29,Closed,0,0,,Closed,0
+AF-2026-0290,IA-2026-05,Vendor Management,Internal Audit,3,Medium,2,2026-03-27,2026-06-25,2026-06-25,0,2026-06-05,Closed,0,0,,Closed,0
+AF-2026-0291,IA-2026-05,Vendor Management,Internal Audit,3,Medium,2,2026-03-27,2026-06-25,2026-06-25,0,2026-06-22,Closed,0,0,,Closed,0
+AF-2026-0292,IA-2026-05,Vendor Management,Internal Audit,3,Low,1,2026-03-27,2026-07-25,2026-07-25,0,2026-07-05,Closed,0,0,,Closed,0
+AF-2026-0293,IA-2026-05,Vendor Management,Internal Audit,3,Low,1,2026-03-27,2026-07-25,2026-10-23,3,2026-11-15,Closed,0,0,,Closed,1
+AF-2026-0294,IA-2026-05,Vendor Management,Internal Audit,3,Low,1,2026-03-27,2026-07-25,2026-07-25,0,2026-06-21,Closed,0,0,,Closed,0
+AF-2026-0295,IA-2026-06,Treasury Limits,Internal Audit,1,Medium,2,2026-03-28,2026-06-26,2026-06-26,0,2026-05-18,Closed,0,0,,Closed,0
+AF-2026-0296,IA-2026-06,Treasury Limits,Internal Audit,1,High,3,2026-03-28,2026-05-27,2026-05-27,0,2026-04-30,Closed,0,0,,Closed,0
+AF-2026-0297,IA-2026-06,Treasury Limits,Internal Audit,1,Medium,2,2026-03-28,2026-06-26,2026-06-26,0,2026-05-16,Closed,0,0,,Closed,0
+AF-2026-0298,IA-2026-06,Treasury Limits,Internal Audit,1,Low,1,2026-03-28,2026-07-26,2026-08-25,1,2026-09-17,Closed,0,0,,Closed,1
+AF-2026-0299,EA-2026-02,Financial Reporting Controls,External Audit,10,Medium,2,2026-03-09,2026-06-07,2026-07-07,1,2026-07-11,Closed,0,0,,Closed,1
+AF-2026-0300,EA-2026-02,Financial Reporting Controls,External Audit,10,Low,1,2026-03-09,2026-07-07,2026-08-06,1,2026-08-06,Closed,0,0,,Closed,1
+AF-2026-0301,EA-2026-02,Financial Reporting Controls,External Audit,10,Medium,2,2026-03-09,2026-06-07,2026-09-05,3,2026-07-02,Closed,0,0,,Closed,1
+AF-2026-0302,EA-2026-02,Financial Reporting Controls,External Audit,10,Medium,2,2026-03-09,2026-06-07,2026-09-05,3,2026-09-25,Closed,0,0,,Closed,1
+AF-2026-0303,EA-2026-02,Financial Reporting Controls,External Audit,10,High,3,2026-03-09,2026-05-08,2026-05-08,0,2026-04-27,Closed,0,0,,Closed,0
+AF-2026-0304,EA-2026-02,Financial Reporting Controls,External Audit,10,Low,1,2026-03-09,2026-07-07,2026-07-07,0,2026-05-20,Closed,0,0,,Closed,0
+AF-2026-0305,EA-2026-02,Financial Reporting Controls,External Audit,10,Low,1,2026-03-09,2026-07-07,2026-07-07,0,2026-06-16,Closed,0,0,,Closed,0
+AF-2026-0306,EA-2026-02,Financial Reporting Controls,External Audit,10,Low,1,2026-03-09,2026-07-07,2026-07-07,0,2026-05-28,Closed,0,0,,Closed,0
+AF-2026-0307,EA-2026-03,Loan Loss Provisioning Data,External Audit,11,High,3,2026-03-09,2026-05-08,2026-07-07,2,2026-05-30,Closed,0,0,,Closed,1
+AF-2026-0308,EA-2026-03,Loan Loss Provisioning Data,External Audit,11,Medium,2,2026-03-09,2026-06-07,2026-09-05,3,2026-08-19,Closed,0,0,,Closed,1
+AF-2026-0309,IA-2026-07,Customer Onboarding,Internal Audit,10,Low,1,2026-03-02,2026-06-30,2026-06-30,0,2026-06-08,Closed,0,0,,Closed,0
+AF-2026-0310,IA-2026-07,Customer Onboarding,Internal Audit,10,Low,1,2026-03-02,2026-06-30,2026-06-30,0,2026-04-16,Closed,0,0,,Closed,0
+AF-2026-0311,IA-2026-08,User Access Management,Internal Audit,5,Medium,2,2026-04-21,2026-07-20,2026-09-18,2,2026-08-27,Closed,0,0,,Closed,1
+AF-2026-0312,IA-2026-08,User Access Management,Internal Audit,5,Low,1,2026-04-21,2026-08-19,2026-11-17,3,2026-09-28,Closed,0,0,,Closed,1
+AF-2026-0313,CT-2026-04,Sanctions Screening Effectiveness,Compliance Testing,4,High,3,2026-05-13,2026-07-12,2026-09-10,2,2026-08-28,Closed,0,0,,Closed,1
+AF-2026-0314,CT-2026-04,Sanctions Screening Effectiveness,Compliance Testing,4,Medium,2,2026-05-13,2026-08-11,2026-08-11,0,2026-08-01,Closed,0,0,,Closed,0
+AF-2026-0315,CT-2026-04,Sanctions Screening Effectiveness,Compliance Testing,4,Low,1,2026-05-13,2026-09-10,2026-09-10,0,2026-08-30,Closed,0,0,,Closed,0
+AF-2026-0316,CT-2026-04,Sanctions Screening Effectiveness,Compliance Testing,4,Medium,2,2026-05-13,2026-08-11,2026-10-10,2,2026-09-18,Closed,0,0,,Closed,1
+AF-2026-0317,CT-2026-04,Sanctions Screening Effectiveness,Compliance Testing,4,High,3,2026-05-13,2026-07-12,2026-07-12,0,2026-07-01,Closed,0,0,,Closed,0
+AF-2026-0318,CT-2026-04,Sanctions Screening Effectiveness,Compliance Testing,4,Medium,2,2026-05-13,2026-08-11,2026-08-11,0,2026-07-26,Closed,0,0,,Closed,0
+AF-2026-0319,IA-2026-09,Branch Cash Management,Internal Audit,1,Low,1,2026-05-06,2026-09-03,2026-09-03,0,2026-06-20,Closed,0,0,,Closed,0
+AF-2026-0320,IA-2026-09,Branch Cash Management,Internal Audit,1,Low,1,2026-05-06,2026-09-03,2026-09-03,0,2026-09-22,Closed,0,0,,Closed,1
+AF-2026-0321,IA-2026-09,Branch Cash Management,Internal Audit,1,Low,1,2026-05-06,2026-09-03,2026-09-03,0,2026-06-17,Closed,0,0,,Closed,0
+AF-2026-0322,IA-2026-09,Branch Cash Management,Internal Audit,1,Medium,2,2026-05-06,2026-08-04,2026-10-03,2,2026-09-17,Closed,0,0,,Closed,1
+AF-2026-0323,IA-2026-09,Branch Cash Management,Internal Audit,1,Low,1,2026-05-06,2026-09-03,2026-10-03,1,2026-10-08,Closed,0,0,,Closed,1
+AF-2026-0324,CT-2026-05,Product Suitability,Compliance Testing,11,Low,1,2026-06-29,2026-10-27,2026-10-27,0,2026-10-23,Closed,0,0,,Closed,0
+AF-2026-0325,CT-2026-05,Product Suitability,Compliance Testing,11,Medium,2,2026-06-29,2026-09-27,2026-11-26,2,2026-10-24,Closed,0,0,,Closed,1
+AF-2026-0326,CT-2026-05,Product Suitability,Compliance Testing,11,Medium,2,2026-06-29,2026-09-27,2026-09-27,0,2026-08-06,Closed,0,0,,Closed,0
+AF-2026-0327,CT-2026-05,Product Suitability,Compliance Testing,11,Medium,2,2026-06-29,2026-09-27,2026-09-27,0,2026-09-24,Closed,0,0,,Closed,0
+AF-2026-0328,CT-2026-05,Product Suitability,Compliance Testing,11,Low,1,2026-06-29,2026-10-27,2026-10-27,0,2026-10-13,Closed,0,0,,Closed,0
+AF-2026-0329,CT-2026-06,Fee Disclosure,Compliance Testing,7,Medium,2,2026-06-03,2026-09-01,2026-09-01,0,2026-07-31,Closed,0,0,,Closed,0
+AF-2026-0330,CT-2026-06,Fee Disclosure,Compliance Testing,7,Medium,2,2026-06-03,2026-09-01,2026-09-01,0,2026-07-22,Closed,0,0,,Closed,0
+AF-2026-0331,CT-2026-06,Fee Disclosure,Compliance Testing,7,Low,1,2026-06-03,2026-10-01,2026-10-01,0,2026-09-25,Closed,0,0,,Closed,0
+AF-2026-0332,CT-2026-06,Fee Disclosure,Compliance Testing,7,Low,1,2026-06-03,2026-10-01,2026-12-30,3,2026-11-13,Closed,0,0,,Closed,1
+AF-2026-0333,CT-2026-07,PDPA Consent Records,Compliance Testing,2,Low,1,2026-06-28,2026-10-26,2026-10-26,0,2026-08-27,Closed,0,0,,Closed,0
+AF-2026-0334,CT-2026-07,PDPA Consent Records,Compliance Testing,2,Medium,2,2026-06-28,2026-09-26,2026-10-26,1,,Open,1,1,35,Overdue 31-90,
+AF-2026-0335,CT-2026-07,PDPA Consent Records,Compliance Testing,2,Medium,2,2026-06-28,2026-09-26,2026-09-26,0,2026-08-27,Closed,0,0,,Closed,0
+AF-2026-0336,IA-2026-10,Customer Onboarding,Internal Audit,11,Low,1,2026-07-23,2026-11-20,2026-11-20,0,2026-11-14,Closed,0,0,,Closed,0
+AF-2026-0337,IA-2026-10,Customer Onboarding,Internal Audit,11,Low,1,2026-07-23,2026-11-20,2026-11-20,0,2026-09-19,Closed,0,0,,Closed,0
+AF-2026-0338,IA-2026-10,Customer Onboarding,Internal Audit,11,Low,1,2026-07-23,2026-11-20,2026-11-20,0,2026-09-15,Closed,0,0,,Closed,0
+AF-2026-0339,IA-2026-10,Customer Onboarding,Internal Audit,11,High,3,2026-07-23,2026-09-21,2026-09-21,0,2026-08-20,Closed,0,0,,Closed,0
+AF-2026-0340,IA-2026-11,Credit Approval Process,Internal Audit,5,Medium,2,2026-07-14,2026-10-12,2026-10-12,0,2026-10-08,Closed,0,0,,Closed,0
+AF-2026-0341,IA-2026-11,Credit Approval Process,Internal Audit,5,Medium,2,2026-07-14,2026-10-12,2026-10-12,0,2026-09-05,Closed,0,0,,Closed,0
+AF-2026-0342,IA-2026-11,Credit Approval Process,Internal Audit,5,Low,1,2026-07-14,2026-11-11,2026-12-11,1,2026-11-24,Closed,0,0,,Closed,1
+AF-2026-0343,IA-2026-12,Complaint Handling,Internal Audit,3,High,3,2026-07-20,2026-09-18,2026-09-18,0,2026-08-24,Closed,0,0,,Closed,0
+AF-2026-0344,IA-2026-12,Complaint Handling,Internal Audit,3,Low,1,2026-07-20,2026-11-17,2026-11-17,0,2026-09-09,Closed,0,0,,Closed,0
+AF-2026-0345,IA-2026-12,Complaint Handling,Internal Audit,3,High,3,2026-07-20,2026-09-18,2026-09-18,0,2026-08-20,Closed,0,0,,Closed,0
+AF-2026-0346,IA-2026-12,Complaint Handling,Internal Audit,3,Medium,2,2026-07-20,2026-10-18,2026-12-17,2,2026-10-29,Closed,0,0,,Closed,1
+AF-2026-0347,IA-2026-12,Complaint Handling,Internal Audit,3,High,3,2026-07-20,2026-09-18,2026-09-18,0,2026-08-22,Closed,0,0,,Closed,0
+AF-2026-0348,IA-2026-12,Complaint Handling,Internal Audit,3,Low,1,2026-07-20,2026-11-17,2026-11-17,0,2026-11-07,Closed,0,0,,Closed,0
+AF-2026-0349,IA-2026-13,Complaint Handling,Internal Audit,11,Low,1,2026-07-24,2026-11-21,2026-12-21,1,,Open,1,0,,Not yet due,
+AF-2026-0350,IA-2026-13,Complaint Handling,Internal Audit,11,High,3,2026-07-24,2026-09-22,2026-09-22,0,2026-09-17,Closed,0,0,,Closed,0
+AF-2026-0351,IA-2026-13,Complaint Handling,Internal Audit,11,Low,1,2026-07-24,2026-11-21,2026-11-21,0,2026-09-04,Closed,0,0,,Closed,0
+AF-2026-0352,IA-2026-13,Complaint Handling,Internal Audit,11,Medium,2,2026-07-24,2026-10-22,2026-10-22,0,2026-08-28,Closed,0,0,,Closed,0
+AF-2026-0353,IA-2026-13,Complaint Handling,Internal Audit,11,Medium,2,2026-07-24,2026-10-22,2026-10-22,0,2026-08-28,Closed,0,0,,Closed,0
+AF-2026-0354,IA-2026-13,Complaint Handling,Internal Audit,11,Low,1,2026-07-24,2026-11-21,2026-11-21,0,2026-10-29,Closed,0,0,,Closed,0
+AF-2026-0355,IA-2026-13,Complaint Handling,Internal Audit,11,Medium,2,2026-07-24,2026-10-22,2026-10-22,0,2026-09-09,Closed,0,0,,Closed,0
+AF-2026-0356,IA-2026-13,Complaint Handling,Internal Audit,11,Medium,2,2026-07-24,2026-10-22,2026-10-22,0,2026-09-11,Closed,0,0,,Closed,0
+AF-2026-0357,EA-2026-04,Loan Loss Provisioning Data,External Audit,4,High,3,2026-08-21,2026-10-20,2026-10-20,0,2026-09-16,Closed,0,0,,Closed,0
+AF-2026-0358,EA-2026-04,Loan Loss Provisioning Data,External Audit,4,Low,1,2026-08-21,2026-12-19,2027-02-17,2,,Open,1,0,,Not yet due,
+AF-2026-0359,EA-2026-04,Loan Loss Provisioning Data,External Audit,4,Medium,2,2026-08-21,2026-11-19,2027-01-18,2,,Open,1,0,,Not yet due,
+AF-2026-0360,IA-2026-14,Complaint Handling,Internal Audit,13,Medium,2,2026-08-14,2026-11-12,2026-11-12,0,2026-11-07,Closed,0,0,,Closed,0
+AF-2026-0361,IA-2026-15,Vendor Management,Internal Audit,7,Low,1,2026-08-19,2026-12-17,2026-12-17,0,2026-11-03,Closed,0,0,,Closed,0
+AF-2026-0362,IA-2026-15,Vendor Management,Internal Audit,7,Low,1,2026-08-19,2026-12-17,2026-12-17,0,,Open,1,0,,Not yet due,
+AF-2026-0363,IA-2026-15,Vendor Management,Internal Audit,7,High,3,2026-08-19,2026-10-18,2026-10-18,0,2026-10-01,Closed,0,0,,Closed,0
+AF-2026-0364,IA-2026-15,Vendor Management,Internal Audit,7,Medium,2,2026-08-19,2026-11-17,2026-11-17,0,2026-11-07,Closed,0,0,,Closed,0
+AF-2026-0365,IA-2026-15,Vendor Management,Internal Audit,7,Medium,2,2026-08-19,2026-11-17,2026-11-17,0,2026-11-01,Closed,0,0,,Closed,0
+AF-2026-0366,IA-2026-15,Vendor Management,Internal Audit,7,High,3,2026-08-19,2026-10-18,2026-10-18,0,2026-11-15,Closed,0,0,,Closed,1
+AF-2026-0367,IA-2026-16,Treasury Limits,Internal Audit,12,High,3,2026-08-13,2026-10-12,2026-10-12,0,2026-09-06,Closed,0,0,,Closed,0
+AF-2026-0368,IA-2026-16,Treasury Limits,Internal Audit,12,Medium,2,2026-08-13,2026-11-11,2026-11-11,0,2026-10-19,Closed,0,0,,Closed,0
+AF-2026-0369,IA-2026-16,Treasury Limits,Internal Audit,12,Medium,2,2026-08-13,2026-11-11,2026-12-11,1,,Open,1,0,,Not yet due,
+AF-2026-0370,IA-2026-16,Treasury Limits,Internal Audit,12,High,3,2026-08-13,2026-10-12,2026-10-12,0,2026-09-27,Closed,0,0,,Closed,0
+AF-2026-0371,IA-2026-16,Treasury Limits,Internal Audit,12,High,3,2026-08-13,2026-10-12,2026-10-12,0,2026-10-10,Closed,0,0,,Closed,0
+AF-2026-0372,IA-2026-16,Treasury Limits,Internal Audit,12,Low,1,2026-08-13,2026-12-11,2026-12-11,0,2026-11-14,Closed,0,0,,Closed,0
+AF-2026-0373,IA-2026-16,Treasury Limits,Internal Audit,12,Low,1,2026-08-13,2026-12-11,2026-12-11,0,2026-11-14,Closed,0,0,,Closed,0
+AF-2026-0374,IA-2026-17,Credit Approval Process,Internal Audit,1,High,3,2026-09-30,2026-11-29,2026-11-29,0,2026-11-12,Closed,0,0,,Closed,0
+AF-2026-0375,IA-2026-17,Credit Approval Process,Internal Audit,1,Medium,2,2026-09-30,2026-12-29,2027-03-29,3,,Open,1,0,,Not yet due,
+AF-2026-0376,IA-2026-17,Credit Approval Process,Internal Audit,1,Medium,2,2026-09-30,2026-12-29,2026-12-29,0,2026-11-25,Closed,0,0,,Closed,0
+AF-2026-0377,IA-2026-17,Credit Approval Process,Internal Audit,1,High,3,2026-09-30,2026-11-29,2026-11-29,0,2026-11-15,Closed,0,0,,Closed,0
+AF-2026-0378,IA-2026-17,Credit Approval Process,Internal Audit,1,High,3,2026-09-30,2026-11-29,2026-11-29,0,2026-11-21,Closed,0,0,,Closed,0
+AF-2026-0379,IA-2026-17,Credit Approval Process,Internal Audit,1,High,3,2026-09-30,2026-11-29,2026-11-29,0,2026-10-28,Closed,0,0,,Closed,0
+AF-2026-0380,IA-2026-18,Branch Cash Management,Internal Audit,1,Low,1,2026-09-08,2027-01-06,2027-01-06,0,,Open,1,0,,Not yet due,
+AF-2026-0381,IA-2026-18,Branch Cash Management,Internal Audit,1,Low,1,2026-09-08,2027-01-06,2027-01-06,0,2026-10-31,Closed,0,0,,Closed,0
+AF-2026-0382,IA-2026-18,Branch Cash Management,Internal Audit,1,Low,1,2026-09-08,2027-01-06,2027-01-06,0,2026-10-31,Closed,0,0,,Closed,0
+AF-2026-0383,IA-2026-18,Branch Cash Management,Internal Audit,1,Medium,2,2026-09-08,2026-12-07,2026-12-07,0,2026-10-29,Closed,0,0,,Closed,0
+AF-2026-0384,IA-2026-18,Branch Cash Management,Internal Audit,1,Medium,2,2026-09-08,2026-12-07,2026-12-07,0,,Open,1,0,,Not yet due,
+AF-2026-0385,IA-2026-18,Branch Cash Management,Internal Audit,1,High,3,2026-09-08,2026-11-07,2026-11-07,0,2026-10-03,Closed,0,0,,Closed,0
+AF-2026-0386,IA-2026-18,Branch Cash Management,Internal Audit,1,Low,1,2026-09-08,2027-01-06,2027-03-07,2,,Open,1,0,,Not yet due,
+AF-2026-0387,CT-2026-08,PDPA Consent Records,Compliance Testing,8,High,3,2026-09-09,2026-11-08,2026-11-08,0,2026-10-10,Closed,0,0,,Closed,0
+AF-2026-0388,CT-2026-08,PDPA Consent Records,Compliance Testing,8,Medium,2,2026-09-09,2026-12-08,2026-12-08,0,,Open,1,0,,Not yet due,
+AF-2026-0389,CT-2026-08,PDPA Consent Records,Compliance Testing,8,Low,1,2026-09-09,2027-01-07,2027-01-07,0,2026-11-04,Closed,0,0,,Closed,0
+AF-2026-0390,IA-2026-19,Collections Practice,Internal Audit,1,Low,1,2026-10-01,2027-01-29,2027-04-29,3,,Open,1,0,,Not yet due,
+AF-2026-0391,IA-2026-19,Collections Practice,Internal Audit,1,High,3,2026-10-01,2026-11-30,2026-11-30,0,2026-11-11,Closed,0,0,,Closed,0
+AF-2026-0392,IA-2026-19,Collections Practice,Internal Audit,1,Low,1,2026-10-01,2027-01-29,2027-01-29,0,,Open,1,0,,Not yet due,
+AF-2026-0393,IA-2026-19,Collections Practice,Internal Audit,1,Low,1,2026-10-01,2027-01-29,2027-01-29,0,,Open,1,0,,Not yet due,
+AF-2026-0394,IA-2026-19,Collections Practice,Internal Audit,1,Low,1,2026-10-01,2027-01-29,2027-01-29,0,,Open,1,0,,Not yet due,
+AF-2026-0395,IA-2026-20,User Access Management,Internal Audit,1,Medium,2,2026-10-01,2026-12-30,2026-12-30,0,,Open,1,0,,Not yet due,
+AF-2026-0396,IA-2026-20,User Access Management,Internal Audit,1,High,3,2026-10-01,2026-11-30,2026-11-30,0,2026-11-04,Closed,0,0,,Closed,0
+AF-2026-0397,IA-2026-20,User Access Management,Internal Audit,1,Medium,2,2026-10-01,2026-12-30,2026-12-30,0,,Open,1,0,,Not yet due,
+AF-2026-0398,IA-2026-20,User Access Management,Internal Audit,1,Low,1,2026-10-01,2027-01-29,2027-01-29,0,,Open,1,0,,Not yet due,
+AF-2026-0399,IA-2026-21,Vendor Management,Internal Audit,1,Medium,2,2026-10-22,2027-01-20,2027-01-20,0,,Open,1,0,,Not yet due,
+AF-2026-0400,IA-2026-21,Vendor Management,Internal Audit,1,Low,1,2026-10-22,2027-02-19,2027-03-21,1,,Open,1,0,,Not yet due,
+AF-2026-0401,IA-2026-21,Vendor Management,Internal Audit,1,Low,1,2026-10-22,2027-02-19,2027-02-19,0,,Open,1,0,,Not yet due,
+AF-2026-0402,IA-2026-21,Vendor Management,Internal Audit,1,Low,1,2026-10-22,2027-02-19,2027-03-21,1,,Open,1,0,,Not yet due,
+AF-2026-0403,IA-2026-21,Vendor Management,Internal Audit,1,Medium,2,2026-10-22,2027-01-20,2027-01-20,0,,Open,1,0,,Not yet due,
+AF-2026-0404,IA-2026-21,Vendor Management,Internal Audit,1,Medium,2,2026-10-22,2027-01-20,2027-01-20,0,,Open,1,0,,Not yet due,
+AF-2026-0405,IA-2026-21,Vendor Management,Internal Audit,1,Medium,2,2026-10-22,2027-01-20,2027-01-20,0,2026-11-29,Closed,0,0,,Closed,0
+AF-2026-0406,IA-2026-21,Vendor Management,Internal Audit,1,Medium,2,2026-10-22,2027-01-20,2027-02-19,1,,Open,1,0,,Not yet due,
+AF-2026-0407,IA-2026-21,Vendor Management,Internal Audit,1,High,3,2026-10-22,2026-12-21,2026-12-21,0,,Open,1,0,,Not yet due,
+AF-2026-0408,IA-2026-21,Vendor Management,Internal Audit,1,Medium,2,2026-10-22,2027-01-20,2027-01-20,0,,Open,1,0,,Not yet due,
+AF-2026-0409,IA-2026-21,Vendor Management,Internal Audit,1,Low,1,2026-10-22,2027-02-19,2027-03-21,1,,Open,1,0,,Not yet due,
+AF-2026-0410,IA-2026-21,Vendor Management,Internal Audit,1,Medium,2,2026-10-22,2027-01-20,2027-01-20,0,2026-11-26,Closed,0,0,,Closed,0
+AF-2026-0411,CT-2026-09,Sanctions Screening Effectiveness,Compliance Testing,1,Low,1,2026-11-02,2027-03-02,2027-05-01,2,,Open,1,0,,Not yet due,
+AF-2026-0412,CT-2026-09,Sanctions Screening Effectiveness,Compliance Testing,1,Medium,2,2026-11-02,2027-01-31,2027-01-31,0,,Open,1,0,,Not yet due,
+AF-2026-0413,CT-2026-09,Sanctions Screening Effectiveness,Compliance Testing,1,Medium,2,2026-11-02,2027-01-31,2027-01-31,0,,Open,1,0,,Not yet due,
+AF-2026-0414,CT-2026-09,Sanctions Screening Effectiveness,Compliance Testing,1,Low,1,2026-11-02,2027-03-02,2027-04-01,1,,Open,1,0,,Not yet due,
+AF-2026-0415,CT-2026-09,Sanctions Screening Effectiveness,Compliance Testing,1,High,3,2026-11-02,2027-01-01,2027-01-01,0,2026-11-24,Closed,0,0,,Closed,0
+AF-2026-0416,CT-2026-09,Sanctions Screening Effectiveness,Compliance Testing,1,Low,1,2026-11-02,2027-03-02,2027-03-02,0,,Open,1,0,,Not yet due,
+AF-2026-0417,CT-2026-09,Sanctions Screening Effectiveness,Compliance Testing,1,Low,1,2026-11-02,2027-03-02,2027-05-31,3,,Open,1,0,,Not yet due,
+AF-2026-0418,CT-2026-09,Sanctions Screening Effectiveness,Compliance Testing,1,Medium,2,2026-11-02,2027-01-31,2027-03-02,1,,Open,1,0,,Not yet due,
+AF-2026-0419,CT-2026-09,Sanctions Screening Effectiveness,Compliance Testing,1,Medium,2,2026-11-02,2027-01-31,2027-01-31,0,,Open,1,0,,Not yet due,
+AF-2026-0420,CT-2026-09,Sanctions Screening Effectiveness,Compliance Testing,1,Medium,2,2026-11-02,2027-01-31,2027-01-31,0,,Open,1,0,,Not yet due,
+AF-2026-0421,CT-2026-09,Sanctions Screening Effectiveness,Compliance Testing,1,Low,1,2026-11-02,2027-03-02,2027-03-02,0,,Open,1,0,,Not yet due,

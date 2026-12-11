@@ -1,0 +1,20 @@
+{
+  "name": "Compliance KRI",
+  "dataColors": ["#1A4D8F", "#4A90C2", "#8CB8DD", "#6B7B8C", "#B0BEC5", "#7E57C2", "#26A69A", "#8D6E63"],
+  "background": "#FFFFFF",
+  "foreground": "#202124",
+  "tableAccent": "#1A4D8F",
+  "good": "#1E8E3E",
+  "neutral": "#F2A900",
+  "bad": "#D93025",
+  "maximum": "#D93025",
+  "center": "#F2A900",
+  "minimum": "#1E8E3E",
+  "null": "#E0E0E0",
+  "textClasses": {
+    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#202124" },
+    "header": { "fontFace": "Segoe UI Semibold", "fontSize": 11, "color": "#202124" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 10, "color": "#5F6368" },
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 24, "color": "#202124" }
+  }
+}

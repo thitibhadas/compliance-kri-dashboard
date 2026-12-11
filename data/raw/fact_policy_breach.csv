@@ -1,0 +1,380 @@
+breach_id,detected_date,occurred_date,policy_key,bu_key,employee_key,severity,breach_category,root_cause,status,resolved_date,financial_impact_thb,regulator_reported_flag
+BR-2024-00001,2024-10-19,2024-09-19,3,1,,Medium,Third Party,Third-party failure,Closed,2025-02-17,19300.0,0
+BR-2024-00002,2024-10-16,2024-10-03,3,1,80,Low,People,Human error,Closed,2024-11-05,0.0,0
+BR-2024-00003,2024-10-07,2024-10-06,6,4,,Low,System,System limitation,Closed,2024-10-31,0.0,0
+BR-2024-00004,2024-10-28,2024-09-22,5,6,595,Medium,People,Lack of training,Closed,2024-11-05,0.0,0
+BR-2024-00005,2024-10-20,2024-08-18,9,6,574,Low,People,Human error,Closed,2024-11-24,0.0,0
+BR-2024-00006,2024-10-21,2024-09-20,9,7,661,Low,People,Inadequate supervision,Closed,2024-11-09,0.0,0
+BR-2024-00007,2024-10-06,2024-09-30,1,8,,Low,System,System limitation,Closed,2024-10-31,0.0,0
+BR-2024-00008,2024-10-05,2024-09-23,4,10,,High,Process,Inadequate procedure,Closed,2024-11-30,152400.0,0
+BR-2024-00009,2024-10-16,2024-09-30,9,11,,Medium,Process,Inadequate procedure,Closed,2025-01-30,25000.0,0
+BR-2024-00010,2024-10-30,2024-10-27,3,11,,High,System,System limitation,Closed,2024-11-28,0.0,1
+BR-2024-00011,2024-10-17,2024-09-23,3,12,1081,High,People,Lack of training,Closed,2024-11-13,0.0,1
+BR-2024-00012,2024-11-24,2024-10-18,1,1,49,High,People,Lack of training,Closed,2025-01-12,423300.0,0
+BR-2024-00013,2024-11-05,2024-10-30,1,2,,Low,System,System limitation,Closed,2024-11-29,0.0,0
+BR-2024-00014,2024-11-17,2024-11-16,9,3,347,Medium,People,Human error,Closed,2025-01-09,0.0,0
+BR-2024-00015,2024-11-26,2024-11-21,4,4,457,Low,People,Lack of training,Closed,2024-12-05,0.0,0
+BR-2024-00016,2024-11-29,2024-11-18,1,5,519,Low,People,Inadequate supervision,Closed,2025-02-09,0.0,0
+BR-2024-00017,2024-11-19,2024-11-06,4,10,,Low,Process,Inadequate procedure,Closed,2025-01-01,0.0,0
+BR-2024-00018,2024-11-07,2024-11-02,9,10,844,High,People,Human error,Closed,2025-01-01,0.0,0
+BR-2024-00019,2024-11-14,2024-11-12,3,10,,High,Process,Inadequate procedure,Closed,2024-12-14,283200.0,0
+BR-2024-00020,2024-11-02,2024-11-01,4,10,,Medium,Process,Inadequate procedure,Closed,2024-11-21,0.0,0
+BR-2024-00021,2024-11-18,2024-10-27,9,10,918,Low,People,Human error,Closed,2024-11-27,0.0,0
+BR-2024-00022,2024-11-05,2024-10-22,3,10,,Low,System,System limitation,Closed,2024-11-22,0.0,0
+BR-2024-00023,2024-11-14,2024-11-02,1,11,,Low,Third Party,Third-party failure,Closed,2024-11-27,0.0,0
+BR-2024-00024,2024-11-08,2024-11-07,8,11,969,Low,People,Lack of training,Closed,2024-12-03,0.0,0
+BR-2024-00025,2024-11-15,2024-11-14,8,12,1064,High,People,Human error,Closed,2025-04-07,393100.0,0
+BR-2024-00026,2024-11-15,2024-10-30,9,12,1066,Medium,People,Deliberate misconduct,Closed,2024-12-09,0.0,0
+BR-2024-00027,2024-12-02,2024-12-01,3,1,98,Low,People,Human error,Closed,2024-12-22,0.0,0
+BR-2024-00028,2024-12-14,2024-12-13,9,1,18,Critical,People,Human error,Closed,2025-02-02,1286800.0,1
+BR-2024-00029,2024-12-21,2024-12-19,1,1,66,Low,People,Human error,Closed,2025-01-14,0.0,0
+BR-2024-00030,2024-12-07,2024-12-02,1,1,,Low,Process,Inadequate procedure,Closed,2024-12-16,0.0,0
+BR-2024-00031,2024-12-02,2024-11-28,2,1,26,Low,People,Human error,Closed,2024-12-27,0.0,0
+BR-2024-00032,2024-12-30,2024-12-25,3,2,262,Critical,People,Lack of training,Closed,2025-02-22,0.0,1
+BR-2024-00033,2024-12-15,2024-12-11,2,3,330,High,People,Deliberate misconduct,Closed,2025-02-15,247200.0,1
+BR-2024-00034,2024-12-17,2024-12-04,7,3,359,Medium,People,Human error,Closed,2025-03-05,0.0,0
+BR-2024-00035,2024-12-11,2024-11-28,6,4,466,Low,People,Human error,Closed,2025-01-03,0.0,0
+BR-2024-00036,2024-12-17,2024-11-20,1,5,518,Medium,People,Human error,Closed,2025-04-27,0.0,0
+BR-2024-00037,2024-12-09,2024-11-27,5,6,,High,System,System limitation,Closed,2025-01-31,0.0,0
+BR-2024-00038,2024-12-21,2024-12-20,3,10,,High,Process,Inadequate procedure,Closed,2025-02-13,152800.0,0
+BR-2024-00039,2024-12-10,2024-11-26,9,11,966,High,People,Lack of training,Closed,2025-01-18,0.0,0
+BR-2024-00040,2024-12-22,2024-12-17,5,12,,Low,System,System limitation,Closed,2025-02-15,0.0,0
+BR-2025-00041,2025-01-30,2024-12-14,2,1,166,Critical,People,Human error,Closed,2025-07-31,1123900.0,1
+BR-2025-00042,2025-01-22,2025-01-14,1,1,45,Low,People,Inadequate supervision,Closed,2025-02-03,0.0,0
+BR-2025-00043,2025-01-04,2024-12-03,9,1,97,Medium,People,Human error,Closed,2025-02-14,0.0,0
+BR-2025-00044,2025-01-28,2025-01-24,8,1,2,Medium,People,Human error,Closed,2025-02-15,0.0,0
+BR-2025-00045,2025-01-10,2024-12-15,9,3,,Medium,System,System limitation,Closed,2025-02-06,0.0,0
+BR-2025-00046,2025-01-10,2024-12-24,1,4,465,Medium,People,Deliberate misconduct,Closed,2025-02-14,0.0,0
+BR-2025-00047,2025-01-27,2025-01-16,7,4,460,High,People,Human error,Closed,2025-02-21,199700.0,0
+BR-2025-00048,2025-01-22,2025-01-14,9,4,428,Low,People,Lack of training,Closed,2025-02-10,0.0,0
+BR-2025-00049,2025-01-01,2024-12-14,3,7,703,Low,People,Inadequate supervision,Closed,2025-01-19,35600.0,0
+BR-2025-00050,2025-01-18,2024-12-22,7,9,793,High,People,Human error,Closed,2025-03-20,370700.0,0
+BR-2025-00051,2025-01-01,2024-12-31,4,10,,Low,System,System limitation,Closed,2025-01-18,0.0,0
+BR-2025-00052,2025-01-11,2025-01-02,2,10,823,Medium,People,Human error,Closed,2025-02-04,0.0,0
+BR-2025-00053,2025-01-26,2025-01-24,5,11,1034,Medium,People,Human error,Closed,2025-03-29,0.0,0
+BR-2025-00054,2025-01-30,2025-01-28,7,12,,Medium,Third Party,Third-party failure,Closed,2025-02-14,0.0,0
+BR-2025-00055,2025-01-22,2025-01-18,1,13,1161,Medium,People,Lack of training,Closed,2025-02-19,32800.0,0
+BR-2025-00056,2025-02-12,2025-02-05,1,1,171,Low,People,Inadequate supervision,Closed,2025-03-04,0.0,0
+BR-2025-00057,2025-02-01,2025-01-29,3,1,89,Critical,People,Human error,Closed,2025-03-11,900200.0,1
+BR-2025-00058,2025-02-18,2025-02-10,4,4,,High,System,System limitation,Closed,2025-03-14,0.0,0
+BR-2025-00059,2025-02-08,2025-02-07,4,4,,Low,System,System limitation,Closed,2025-02-19,2600.0,0
+BR-2025-00060,2025-02-25,2025-02-07,9,6,,Low,Process,Inadequate procedure,Closed,2025-03-05,0.0,0
+BR-2025-00061,2025-02-14,2024-12-16,1,6,,Medium,System,System limitation,Closed,2025-03-22,0.0,0
+BR-2025-00062,2025-02-12,2025-02-10,2,7,698,Low,People,Human error,Closed,2025-02-25,0.0,0
+BR-2025-00063,2025-02-27,2025-02-26,4,8,,Low,System,System limitation,Closed,2025-03-12,0.0,0
+BR-2025-00064,2025-02-02,2025-02-01,6,9,,Medium,Process,Inadequate procedure,Closed,2025-02-21,0.0,0
+BR-2025-00065,2025-02-24,2025-02-14,4,10,816,Low,People,Lack of training,Closed,2025-03-07,2000.0,0
+BR-2025-00066,2025-02-04,2025-01-06,5,11,,High,System,System limitation,Closed,2025-03-07,0.0,0
+BR-2025-00067,2025-02-08,2025-01-29,5,11,,Medium,System,System limitation,Closed,2025-03-15,0.0,0
+BR-2025-00068,2025-02-10,2025-02-05,5,12,1102,Medium,People,Human error,Closed,2025-04-05,10000.0,0
+BR-2025-00069,2025-03-17,2025-03-16,8,1,,High,System,System limitation,Closed,2025-05-05,383400.0,0
+BR-2025-00070,2025-03-01,2025-02-22,6,1,95,Medium,People,Human error,Closed,2025-04-21,0.0,0
+BR-2025-00071,2025-03-19,2025-02-22,1,1,54,High,People,Lack of training,Closed,2025-03-27,710100.0,1
+BR-2025-00072,2025-03-04,2025-03-03,9,5,,Medium,Third Party,Third-party failure,Closed,2025-06-15,0.0,0
+BR-2025-00073,2025-03-01,2025-02-16,3,5,,Medium,Third Party,Third-party failure,Closed,2025-07-27,0.0,0
+BR-2025-00074,2025-03-11,2025-03-11,2,5,556,Medium,People,Human error,Closed,2025-04-24,55600.0,0
+BR-2025-00075,2025-03-30,2025-03-24,6,8,722,Medium,People,Human error,Closed,2025-04-28,0.0,0
+BR-2025-00076,2025-03-12,2025-03-12,6,8,752,Medium,People,Deliberate misconduct,Closed,2025-03-21,0.0,0
+BR-2025-00077,2025-03-05,2025-02-27,1,9,806,Medium,People,Lack of training,Closed,2025-03-23,0.0,0
+BR-2025-00078,2025-03-23,2025-03-04,8,10,839,Medium,People,Lack of training,Closed,2025-04-12,0.0,0
+BR-2025-00079,2025-03-21,2025-03-19,3,12,1080,Low,People,Human error,Closed,2025-04-05,0.0,0
+BR-2025-00080,2025-04-01,2025-03-20,1,1,117,Medium,People,Human error,Closed,2025-07-12,0.0,0
+BR-2025-00081,2025-04-26,2025-04-22,8,1,,Low,Third Party,Third-party failure,Closed,2025-05-14,0.0,0
+BR-2025-00082,2025-04-23,2025-04-22,3,2,268,Medium,People,Human error,Closed,2025-07-27,0.0,0
+BR-2025-00083,2025-04-04,2025-03-28,1,2,231,High,People,Deliberate misconduct,Closed,2025-05-12,0.0,0
+BR-2025-00084,2025-04-24,2025-04-15,1,3,345,Low,People,Human error,Closed,2025-05-25,0.0,0
+BR-2025-00085,2025-04-30,2025-04-20,9,4,,Low,Third Party,Third-party failure,Closed,2025-05-15,0.0,0
+BR-2025-00086,2025-04-29,2025-04-21,8,4,424,Medium,People,Lack of training,Closed,2025-05-15,13600.0,0
+BR-2025-00087,2025-04-25,2025-04-12,3,5,530,Medium,People,Lack of training,Closed,2025-07-12,33800.0,0
+BR-2025-00088,2025-04-05,2025-03-04,4,6,600,Medium,People,Human error,Closed,2025-04-18,0.0,0
+BR-2025-00089,2025-04-22,2025-03-19,3,7,684,Medium,People,Lack of training,Closed,2025-05-11,71300.0,0
+BR-2025-00090,2025-04-12,2025-03-25,7,7,678,Low,People,Human error,Closed,2025-05-25,0.0,0
+BR-2025-00091,2025-04-24,2025-04-21,7,9,806,Medium,People,Human error,Closed,2025-05-17,15300.0,0
+BR-2025-00092,2025-04-03,2025-03-23,4,10,906,Low,People,Human error,Closed,2025-04-21,0.0,0
+BR-2025-00093,2025-04-13,2025-04-09,4,10,914,Medium,People,Lack of training,Closed,2025-08-15,0.0,0
+BR-2025-00094,2025-04-17,2025-04-17,4,10,,Medium,Process,Inadequate procedure,Closed,2025-05-26,0.0,0
+BR-2025-00095,2025-04-04,2025-04-02,9,11,985,Low,People,Human error,Closed,2025-04-19,0.0,0
+BR-2025-00096,2025-04-30,2025-04-25,8,11,995,Medium,People,Lack of training,Closed,2025-06-06,0.0,0
+BR-2025-00097,2025-04-20,2025-04-12,5,12,1118,Low,People,Human error,Closed,2025-05-16,0.0,0
+BR-2025-00098,2025-05-01,2025-04-28,2,1,155,Low,People,Human error,Closed,2025-05-21,0.0,0
+BR-2025-00099,2025-05-02,2025-04-01,1,2,,Critical,Process,Inadequate procedure,Closed,2025-05-31,3045600.0,1
+BR-2025-00100,2025-05-06,2025-04-09,9,4,,Medium,Process,Inadequate procedure,Closed,2025-06-08,0.0,0
+BR-2025-00101,2025-05-02,2025-05-02,1,6,,Medium,Third Party,Third-party failure,Closed,2025-06-21,30700.0,0
+BR-2025-00102,2025-05-01,2025-04-21,4,10,870,Low,People,Inadequate supervision,Closed,2025-05-13,0.0,0
+BR-2025-00103,2025-05-21,2025-05-04,3,10,846,Low,People,Human error,Closed,2025-06-02,0.0,0
+BR-2025-00104,2025-06-01,2025-04-05,1,1,164,Medium,People,Lack of training,Closed,2025-07-03,0.0,0
+BR-2025-00105,2025-06-24,2025-06-24,5,1,116,Low,People,Inadequate supervision,Closed,2025-07-20,0.0,0
+BR-2025-00106,2025-06-02,2025-05-29,1,1,148,Medium,People,Deliberate misconduct,Closed,2025-06-11,47400.0,0
+BR-2025-00107,2025-06-01,2025-05-21,3,1,,High,Process,Inadequate procedure,Closed,2025-06-22,1446400.0,0
+BR-2025-00108,2025-06-11,2025-05-11,2,3,363,Medium,People,Lack of training,Closed,2025-06-28,0.0,0
+BR-2025-00109,2025-06-23,2025-06-02,2,3,379,Low,People,Human error,Closed,2025-06-28,0.0,0
+BR-2025-00110,2025-06-08,2025-05-06,1,4,,Low,Process,Inadequate procedure,Closed,2025-06-17,0.0,0
+BR-2025-00111,2025-06-28,2025-06-15,4,4,441,Critical,People,Lack of training,Closed,2025-07-30,0.0,1
+BR-2025-00112,2025-06-28,2025-06-25,2,6,,Medium,System,System limitation,Closed,2025-07-21,0.0,0
+BR-2025-00113,2025-06-03,2025-05-10,5,10,914,Low,People,Human error,Closed,2025-07-14,0.0,0
+BR-2025-00114,2025-06-22,2025-05-24,1,10,864,High,People,Human error,Closed,2025-08-26,0.0,0
+BR-2025-00115,2025-06-07,2025-06-04,4,10,850,Low,People,Human error,Closed,2025-06-24,0.0,0
+BR-2025-00116,2025-06-19,2025-06-12,4,10,,Low,System,System limitation,Closed,2025-07-12,0.0,0
+BR-2025-00117,2025-06-25,2025-06-09,9,10,845,Low,People,Human error,Closed,2025-07-04,0.0,0
+BR-2025-00118,2025-06-24,2025-06-21,9,11,967,Low,People,Human error,Closed,2025-07-23,0.0,0
+BR-2025-00119,2025-06-03,2025-05-24,2,11,1026,Medium,People,Human error,Closed,2025-06-18,0.0,0
+BR-2025-00120,2025-06-16,2025-05-20,5,12,1116,Medium,People,Deliberate misconduct,Closed,2025-07-06,0.0,0
+BR-2025-00121,2025-06-14,2025-06-05,7,12,1089,Low,People,Lack of training,Closed,2025-06-23,0.0,0
+BR-2025-00122,2025-06-21,2025-06-08,3,12,1113,Medium,People,Human error,Closed,2025-06-27,16500.0,0
+BR-2025-00123,2025-07-17,2025-07-14,3,1,29,Low,People,Human error,Closed,2025-08-20,0.0,0
+BR-2025-00124,2025-07-13,2025-07-10,9,1,171,Low,People,Lack of training,Closed,2025-08-31,0.0,0
+BR-2025-00125,2025-07-03,2025-06-18,3,4,,Low,System,System limitation,Closed,2025-07-27,0.0,0
+BR-2025-00126,2025-07-20,2025-07-12,1,4,413,Low,People,Lack of training,Closed,2025-07-31,0.0,0
+BR-2025-00127,2025-07-17,2025-07-04,3,4,,Low,System,System limitation,Closed,2025-07-25,0.0,0
+BR-2025-00128,2025-07-10,2025-07-10,1,4,404,Critical,People,Lack of training,Closed,2026-01-04,3503200.0,1
+BR-2025-00129,2025-07-20,2025-06-26,1,5,561,Medium,People,Deliberate misconduct,Closed,2025-08-19,0.0,0
+BR-2025-00130,2025-07-04,2025-06-24,2,7,686,Critical,People,Lack of training,Closed,2025-11-16,5176300.0,1
+BR-2025-00131,2025-07-04,2025-07-02,9,8,,Low,Process,Inadequate procedure,Closed,2025-07-20,0.0,0
+BR-2025-00132,2025-07-28,2025-07-25,5,8,742,High,People,Human error,Closed,2025-09-12,0.0,0
+BR-2025-00133,2025-07-30,2025-07-14,4,8,,High,Third Party,Third-party failure,Closed,2025-10-27,401800.0,0
+BR-2025-00134,2025-07-24,2025-05-29,6,9,,Low,Process,Inadequate procedure,Closed,2025-08-07,0.0,0
+BR-2025-00135,2025-07-10,2025-07-03,4,10,910,High,People,Human error,Closed,2025-08-08,429100.0,0
+BR-2025-00136,2025-07-02,2025-06-17,8,11,1017,High,People,Lack of training,Closed,2025-11-03,0.0,0
+BR-2025-00137,2025-07-02,2025-05-03,3,11,1017,Medium,People,Human error,Closed,2025-07-15,0.0,0
+BR-2025-00138,2025-07-30,2025-07-21,4,11,966,High,People,Deliberate misconduct,Closed,2025-09-04,271600.0,0
+BR-2025-00139,2025-08-25,2025-08-13,2,1,,Medium,Third Party,Third-party failure,Closed,2025-09-15,0.0,0
+BR-2025-00140,2025-08-12,2025-08-09,2,2,264,Low,People,Human error,Closed,2025-10-06,0.0,0
+BR-2025-00141,2025-08-16,2025-07-16,1,2,,Low,Process,Inadequate procedure,Closed,2025-08-25,0.0,0
+BR-2025-00142,2025-08-07,2025-08-04,3,3,315,High,People,Lack of training,Closed,2025-09-12,0.0,1
+BR-2025-00143,2025-08-02,2025-07-29,5,3,362,Medium,People,Deliberate misconduct,Closed,2025-09-02,0.0,0
+BR-2025-00144,2025-08-20,2025-08-20,1,4,449,Medium,People,Deliberate misconduct,Closed,2025-09-29,0.0,0
+BR-2025-00145,2025-08-21,2025-08-21,1,4,,High,System,System limitation,Closed,2025-10-24,0.0,1
+BR-2025-00146,2025-08-06,2025-08-06,1,5,551,Medium,People,Human error,Closed,2025-10-24,15500.0,0
+BR-2025-00147,2025-08-20,2025-08-13,4,6,,High,Process,Inadequate procedure,Closed,2025-09-18,276400.0,0
+BR-2025-00148,2025-08-12,2025-08-11,7,10,,Medium,Process,Inadequate procedure,Closed,2025-09-15,0.0,0
+BR-2025-00149,2025-08-12,2025-08-01,8,10,,Medium,System,System limitation,Closed,2025-08-28,0.0,0
+BR-2025-00150,2025-08-04,2025-07-12,5,11,1011,Medium,People,Inadequate supervision,Closed,2025-08-30,32100.0,0
+BR-2025-00151,2025-09-28,2025-09-27,1,1,163,Medium,People,Lack of training,Closed,2025-10-24,0.0,0
+BR-2025-00152,2025-09-19,2025-09-08,4,3,319,Medium,People,Deliberate misconduct,Closed,2025-11-18,0.0,0
+BR-2025-00153,2025-09-19,2025-09-19,3,3,,Low,System,System limitation,Closed,2025-11-08,3800.0,0
+BR-2025-00154,2025-09-28,2025-09-26,4,3,321,Low,People,Human error,Closed,2025-10-17,0.0,0
+BR-2025-00155,2025-09-20,2025-09-07,1,4,470,Low,People,Human error,Closed,2025-10-22,0.0,0
+BR-2025-00156,2025-09-20,2025-09-17,4,4,,Low,Process,Inadequate procedure,Closed,2025-10-09,0.0,0
+BR-2025-00157,2025-09-01,2025-08-04,9,5,549,Low,People,Lack of training,Closed,2025-09-15,0.0,0
+BR-2025-00158,2025-09-23,2025-09-22,3,5,537,Low,People,Human error,Closed,2025-10-12,0.0,0
+BR-2025-00159,2025-09-22,2025-09-09,2,6,649,Low,People,Human error,Closed,2025-11-01,0.0,0
+BR-2025-00160,2025-09-27,2025-08-22,6,6,617,Low,People,Human error,Closed,2025-10-02,0.0,0
+BR-2025-00161,2025-09-02,2025-09-02,8,6,627,Medium,People,Human error,Closed,2025-11-18,0.0,0
+BR-2025-00162,2025-09-04,2025-08-18,4,6,642,Low,People,Lack of training,Closed,2025-09-09,0.0,0
+BR-2025-00163,2025-09-27,2025-09-26,4,10,871,Medium,People,Lack of training,Closed,2025-11-23,0.0,0
+BR-2025-00164,2025-09-28,2025-09-25,5,11,,Low,System,System limitation,Closed,2025-11-04,0.0,0
+BR-2025-00165,2025-09-25,2025-09-20,6,11,969,Low,People,Human error,Closed,2025-10-12,0.0,0
+BR-2025-00166,2025-09-05,2025-08-06,2,12,1113,High,People,Inadequate supervision,Closed,2025-10-18,0.0,0
+BR-2025-00167,2025-09-14,2025-09-09,8,13,1146,Low,People,Lack of training,Closed,2025-10-08,0.0,0
+BR-2025-00168,2025-10-26,2025-10-24,4,3,372,Low,People,Human error,Closed,2025-11-05,0.0,0
+BR-2025-00169,2025-10-31,2025-10-26,3,4,,Medium,Third Party,Third-party failure,Closed,2025-12-31,0.0,0
+BR-2025-00170,2025-10-25,2025-10-22,4,4,,Medium,Process,Inadequate procedure,Closed,2025-11-21,0.0,0
+BR-2025-00171,2025-10-15,2025-10-11,1,4,422,Medium,People,Human error,Closed,2025-11-21,0.0,0
+BR-2025-00172,2025-10-17,2025-10-09,1,6,586,Medium,People,Deliberate misconduct,Closed,2025-11-13,0.0,0
+BR-2025-00173,2025-10-30,2025-10-18,3,9,,Low,Process,Inadequate procedure,Closed,2025-11-12,0.0,0
+BR-2025-00174,2025-10-05,2025-09-28,3,10,848,Low,People,Inadequate supervision,Closed,2025-10-18,0.0,0
+BR-2025-00175,2025-10-19,2025-09-15,4,10,868,Medium,People,Human error,Closed,2025-10-30,0.0,0
+BR-2025-00176,2025-10-28,2025-10-14,1,11,,Low,Third Party,Third-party failure,Closed,2025-11-22,0.0,0
+BR-2025-00177,2025-10-07,2025-09-27,5,12,1087,Medium,People,Deliberate misconduct,Closed,2025-12-02,0.0,0
+BR-2025-00178,2025-11-17,2025-11-11,1,1,,Low,System,System limitation,Closed,2025-12-05,0.0,0
+BR-2025-00179,2025-11-02,2025-10-17,3,1,214,Medium,People,Human error,Closed,2026-02-18,0.0,0
+BR-2025-00180,2025-11-22,2025-11-14,8,1,25,Low,People,Human error,Closed,2025-12-19,0.0,0
+BR-2025-00181,2025-11-15,2025-11-10,1,2,,Low,System,System limitation,Closed,2025-11-26,0.0,0
+BR-2025-00182,2025-11-03,2025-10-30,1,3,,Medium,Process,Inadequate procedure,Closed,2025-11-30,59600.0,0
+BR-2025-00183,2025-11-19,2025-10-30,5,3,331,Low,People,Human error,Closed,2025-11-30,0.0,0
+BR-2025-00184,2025-11-15,2025-11-04,1,4,,Low,Process,Inadequate procedure,Closed,2025-11-28,0.0,0
+BR-2025-00185,2025-11-03,2025-10-13,3,5,540,Medium,People,Lack of training,Closed,2025-12-19,0.0,0
+BR-2025-00186,2025-11-11,2025-11-02,6,7,,Medium,System,System limitation,Closed,2025-12-05,0.0,0
+BR-2025-00187,2025-11-07,2025-10-24,1,7,,Low,System,System limitation,Closed,2025-11-30,0.0,0
+BR-2025-00188,2025-11-23,2025-10-30,3,9,792,Medium,People,Human error,Closed,2025-12-07,0.0,0
+BR-2025-00189,2025-11-29,2025-11-27,9,10,864,Medium,People,Human error,Closed,2025-12-23,0.0,0
+BR-2025-00190,2025-11-25,2025-11-14,8,10,821,Medium,People,Deliberate misconduct,Closed,2026-01-02,0.0,0
+BR-2025-00191,2025-11-20,2025-11-18,5,11,950,Low,People,Inadequate supervision,Closed,2025-11-27,0.0,0
+BR-2025-00192,2025-11-02,2025-10-27,3,12,1082,Low,People,Lack of training,Closed,2025-12-18,0.0,0
+BR-2025-00193,2025-12-06,2025-12-06,1,1,,Medium,System,System limitation,Closed,2025-12-16,0.0,0
+BR-2025-00194,2025-12-29,2025-12-20,1,1,220,Low,People,Lack of training,Closed,2026-01-16,0.0,0
+BR-2025-00195,2025-12-08,2025-12-03,1,4,,Low,Third Party,Third-party failure,Closed,2025-12-31,0.0,0
+BR-2025-00196,2025-12-07,2025-11-22,4,4,419,High,People,Lack of training,Closed,2026-01-02,0.0,0
+BR-2025-00197,2025-12-23,2025-12-19,1,5,,Medium,Third Party,Third-party failure,Closed,2026-05-03,0.0,0
+BR-2025-00198,2025-12-21,2025-12-11,4,10,844,Low,People,Human error,Closed,2025-12-30,0.0,0
+BR-2025-00199,2025-12-22,2025-12-21,3,10,,Low,System,System limitation,Closed,2026-01-21,2500.0,0
+BR-2025-00200,2025-12-12,2025-11-26,9,11,1026,Low,People,Human error,Closed,2025-12-26,0.0,0
+BR-2025-00201,2025-12-11,2025-12-06,5,12,1107,Medium,People,Deliberate misconduct,Closed,2026-01-14,0.0,0
+BR-2025-00202,2025-12-07,2025-12-07,8,12,1086,Low,People,Human error,Closed,2025-12-22,0.0,0
+BR-2026-00203,2026-01-05,2025-12-31,3,1,114,Low,People,Human error,Closed,2026-01-21,0.0,0
+BR-2026-00204,2026-01-26,2026-01-15,8,2,280,Low,People,Inadequate supervision,Closed,2026-02-01,0.0,0
+BR-2026-00205,2026-01-07,2026-01-06,8,2,,Critical,Third Party,Third-party failure,Closed,2026-11-15,2525300.0,1
+BR-2026-00206,2026-01-07,2025-12-16,3,4,452,Medium,People,Lack of training,Closed,2026-02-14,0.0,0
+BR-2026-00207,2026-01-20,2025-12-30,4,4,,Low,System,System limitation,Closed,2026-02-05,0.0,0
+BR-2026-00208,2026-01-09,2026-01-09,6,5,501,Low,People,Human error,Closed,2026-01-13,0.0,0
+BR-2026-00209,2026-01-23,2026-01-14,1,5,510,Low,People,Human error,Closed,2026-03-08,0.0,0
+BR-2026-00210,2026-01-31,2026-01-25,4,10,,High,Process,Inadequate procedure,Closed,2026-04-03,738900.0,0
+BR-2026-00211,2026-01-30,2026-01-06,4,10,926,Low,People,Human error,Closed,2026-02-09,0.0,0
+BR-2026-00212,2026-01-29,2026-01-26,4,10,,Low,Third Party,Third-party failure,Closed,2026-04-02,0.0,0
+BR-2026-00213,2026-01-08,2025-12-29,4,10,868,Low,People,Human error,Closed,2026-01-26,0.0,0
+BR-2026-00214,2026-01-14,2026-01-10,4,10,,Medium,Process,Inadequate procedure,Closed,2026-05-17,0.0,0
+BR-2026-00215,2026-01-28,2026-01-11,4,10,,Low,System,System limitation,Closed,2026-02-15,0.0,0
+BR-2026-00216,2026-01-30,2026-01-02,9,11,1049,Low,People,Human error,Closed,2026-03-09,0.0,0
+BR-2026-00217,2026-01-25,2026-01-25,5,12,1133,Medium,People,Lack of training,Closed,2026-03-10,73700.0,0
+BR-2026-00218,2026-01-10,2025-12-27,3,13,1153,High,People,Human error,Closed,2026-02-23,0.0,1
+BR-2026-00219,2026-02-08,2026-01-31,1,1,14,Low,People,Human error,Closed,2026-03-10,0.0,0
+BR-2026-00220,2026-02-02,2026-01-19,3,1,,Low,System,System limitation,Closed,2026-02-24,0.0,0
+BR-2026-00221,2026-02-17,2026-02-05,3,3,317,Low,People,Lack of training,Closed,2026-06-09,0.0,0
+BR-2026-00222,2026-02-18,2026-01-31,3,4,,Medium,Process,Inadequate procedure,Closed,2026-03-11,0.0,0
+BR-2026-00223,2026-02-09,2026-01-02,4,4,,High,System,System limitation,Closed,2026-03-23,372000.0,0
+BR-2026-00224,2026-02-09,2026-01-21,1,4,456,Medium,People,Deliberate misconduct,Closed,2026-03-09,0.0,0
+BR-2026-00225,2026-02-14,2026-02-06,1,5,508,Medium,People,Inadequate supervision,Closed,2026-02-24,0.0,0
+BR-2026-00226,2026-02-07,2026-01-30,7,6,609,Critical,People,Human error,Closed,2026-06-16,3084100.0,1
+BR-2026-00227,2026-02-10,2026-01-19,4,6,,Low,Process,Inadequate procedure,Closed,2026-02-19,0.0,0
+BR-2026-00228,2026-02-14,2026-02-14,1,8,739,High,People,Lack of training,Closed,2026-05-25,1096400.0,0
+BR-2026-00229,2026-02-18,2026-02-17,4,10,,Medium,Process,Inadequate procedure,Closed,2026-03-24,79400.0,0
+BR-2026-00230,2026-02-22,2026-02-22,4,10,895,Low,People,Human error,Closed,2026-03-12,0.0,0
+BR-2026-00231,2026-02-18,2026-02-17,4,10,,Critical,Third Party,Third-party failure,Closed,2026-05-22,0.0,1
+BR-2026-00232,2026-02-06,2026-01-11,5,11,1027,Critical,People,Human error,Closed,2026-03-16,2173500.0,1
+BR-2026-00233,2026-02-25,2026-02-15,5,11,970,Medium,People,Deliberate misconduct,Closed,2026-04-17,0.0,0
+BR-2026-00234,2026-02-21,2026-02-12,1,13,1138,Critical,People,Human error,Closed,2026-04-08,1955900.0,1
+BR-2026-00235,2026-03-17,2026-03-11,1,1,51,Low,People,Human error,Closed,2026-04-15,0.0,0
+BR-2026-00236,2026-03-08,2026-03-08,3,1,79,Low,People,Inadequate supervision,Closed,2026-03-23,0.0,0
+BR-2026-00237,2026-03-25,2026-03-15,5,1,,High,System,System limitation,Closed,2026-06-02,227300.0,0
+BR-2026-00238,2026-03-06,2026-03-03,2,2,237,Medium,People,Deliberate misconduct,Closed,2026-04-11,0.0,0
+BR-2026-00239,2026-03-17,2026-03-16,8,4,,Low,Third Party,Third-party failure,Closed,2026-03-27,0.0,0
+BR-2026-00240,2026-03-17,2026-03-09,1,4,447,High,People,Human error,Closed,2026-04-11,172000.0,1
+BR-2026-00241,2026-03-11,2026-02-12,5,4,451,Medium,People,Human error,Closed,2026-05-06,0.0,0
+BR-2026-00242,2026-03-22,2026-03-22,1,5,533,Medium,People,Human error,Closed,2026-04-20,22300.0,0
+BR-2026-00243,2026-03-04,2026-02-26,1,6,575,Medium,People,Deliberate misconduct,Closed,2026-05-29,0.0,0
+BR-2026-00244,2026-03-31,2026-03-18,1,7,,High,Process,Inadequate procedure,Closed,2026-05-10,0.0,1
+BR-2026-00245,2026-03-04,2026-02-10,2,7,665,Medium,People,Human error,Closed,2026-04-20,0.0,0
+BR-2026-00246,2026-03-15,2026-03-01,6,9,,Low,Process,Inadequate procedure,Closed,2026-04-03,0.0,0
+BR-2026-00247,2026-03-08,2026-03-06,4,10,948,Medium,People,Lack of training,Closed,2026-04-27,37300.0,0
+BR-2026-00248,2026-03-23,2026-03-19,4,10,,Low,Third Party,Third-party failure,Closed,2026-04-21,0.0,0
+BR-2026-00249,2026-03-10,2026-03-08,4,10,914,Medium,People,Deliberate misconduct,Closed,2026-06-06,0.0,0
+BR-2026-00250,2026-03-11,2026-03-08,4,10,944,Low,People,Lack of training,Closed,2026-03-20,0.0,0
+BR-2026-00251,2026-03-23,2026-03-11,4,10,917,Low,People,Human error,Closed,2026-04-14,0.0,0
+BR-2026-00252,2026-03-15,2026-03-04,1,10,,Low,Process,Inadequate procedure,Closed,2026-06-14,0.0,0
+BR-2026-00253,2026-03-27,2026-03-11,8,11,994,Medium,People,Deliberate misconduct,Closed,2026-04-10,0.0,0
+BR-2026-00254,2026-03-01,2026-03-01,8,11,,Low,Process,Inadequate procedure,Closed,2026-03-12,0.0,0
+BR-2026-00255,2026-03-27,2026-03-05,4,12,1073,Low,People,Human error,Closed,2026-04-22,0.0,0
+BR-2026-00256,2026-04-16,2026-04-13,4,1,,Medium,Third Party,Third-party failure,Closed,2026-05-24,0.0,0
+BR-2026-00257,2026-04-03,2026-03-30,7,1,136,Medium,People,Human error,Closed,2026-09-26,331400.0,0
+BR-2026-00258,2026-04-20,2026-04-15,1,1,213,Medium,People,Lack of training,Closed,2026-06-04,14300.0,0
+BR-2026-00259,2026-04-01,2026-03-31,4,2,276,Medium,People,Deliberate misconduct,Closed,2026-05-05,0.0,0
+BR-2026-00260,2026-04-12,2026-04-03,3,2,,High,System,System limitation,Closed,2026-08-18,60200.0,0
+BR-2026-00261,2026-04-02,2026-03-03,1,3,337,Low,People,Human error,Closed,2026-04-12,0.0,0
+BR-2026-00262,2026-04-03,2026-03-22,3,4,477,High,People,Human error,Closed,2026-05-19,0.0,0
+BR-2026-00263,2026-04-03,2026-03-21,4,4,401,Medium,People,Lack of training,Closed,2026-05-15,67000.0,0
+BR-2026-00264,2026-04-18,2026-03-27,1,6,611,High,People,Human error,Closed,2026-06-02,0.0,0
+BR-2026-00265,2026-04-24,2026-04-18,8,7,,Low,System,System limitation,Closed,2026-04-28,0.0,0
+BR-2026-00266,2026-04-07,2026-04-02,4,8,,Medium,Third Party,Third-party failure,Closed,2026-05-29,0.0,0
+BR-2026-00267,2026-04-23,2026-04-22,4,10,830,Low,People,Lack of training,Closed,2026-05-14,0.0,0
+BR-2026-00268,2026-04-07,2026-04-04,4,10,859,Low,People,Lack of training,Closed,2026-04-22,6700.0,0
+BR-2026-00269,2026-04-10,2026-03-22,3,10,,Medium,Process,Inadequate procedure,Closed,2026-05-25,0.0,0
+BR-2026-00270,2026-04-01,2026-03-26,4,10,891,Low,People,Lack of training,Closed,2026-05-29,0.0,0
+BR-2026-00271,2026-04-25,2026-04-24,4,10,,Medium,Process,Inadequate procedure,Closed,2026-07-12,0.0,0
+BR-2026-00272,2026-04-09,2026-04-04,4,10,858,Medium,People,Deliberate misconduct,Closed,2026-05-02,0.0,0
+BR-2026-00273,2026-04-05,2026-04-03,9,10,858,Low,People,Human error,Closed,2026-05-07,0.0,0
+BR-2026-00274,2026-04-30,2026-03-11,4,10,848,Medium,People,Deliberate misconduct,Closed,2026-05-26,0.0,0
+BR-2026-00275,2026-04-14,2026-03-27,1,10,850,Medium,People,Human error,Closed,2026-06-08,67900.0,0
+BR-2026-00276,2026-04-27,2026-04-07,3,10,831,Medium,People,Human error,Closed,2026-06-23,0.0,0
+BR-2026-00277,2026-04-22,2026-03-28,4,10,845,Medium,People,Deliberate misconduct,Closed,2026-07-01,0.0,0
+BR-2026-00278,2026-04-24,2026-04-21,3,11,1044,High,People,Lack of training,Closed,2026-07-03,106400.0,1
+BR-2026-00279,2026-04-14,2026-03-30,9,11,963,Low,People,Lack of training,Closed,2026-06-02,0.0,0
+BR-2026-00280,2026-05-27,2026-05-11,1,1,,Low,Third Party,Third-party failure,Closed,2026-07-05,0.0,0
+BR-2026-00281,2026-05-30,2026-05-28,1,1,147,Medium,People,Lack of training,Closed,2026-06-25,0.0,0
+BR-2026-00282,2026-05-16,2026-05-06,9,1,,Medium,Process,Inadequate procedure,Closed,2026-08-12,50900.0,0
+BR-2026-00283,2026-05-09,2026-04-30,1,3,332,Low,People,Human error,Closed,2026-05-24,0.0,0
+BR-2026-00284,2026-05-19,2026-04-29,9,4,419,Medium,People,Deliberate misconduct,Closed,2026-08-30,0.0,0
+BR-2026-00285,2026-05-07,2026-04-13,2,5,,Low,Process,Inadequate procedure,Closed,2026-06-02,0.0,0
+BR-2026-00286,2026-05-22,2026-05-16,9,5,567,Critical,People,Human error,Closed,2026-07-27,3665400.0,1
+BR-2026-00287,2026-05-28,2026-05-15,1,6,,Low,Process,Inadequate procedure,Closed,2026-06-10,0.0,0
+BR-2026-00288,2026-05-10,2026-04-28,4,8,,Low,Third Party,Third-party failure,Closed,2026-05-26,0.0,0
+BR-2026-00289,2026-05-11,2026-05-11,3,12,1127,Medium,People,Lack of training,Closed,2026-07-17,0.0,0
+BR-2026-00290,2026-05-19,2026-05-18,8,12,1133,Medium,People,Lack of training,Closed,2026-07-03,0.0,0
+BR-2026-00291,2026-06-03,2026-06-02,1,1,,Medium,System,System limitation,Closed,2026-06-25,56600.0,0
+BR-2026-00292,2026-06-15,2026-06-06,7,1,9,Medium,People,Deliberate misconduct,Closed,2026-08-09,110100.0,0
+BR-2026-00293,2026-06-18,2026-06-03,9,1,164,High,People,Human error,Closed,2026-07-14,318100.0,0
+BR-2026-00294,2026-06-14,2026-05-29,4,1,,High,Process,Inadequate procedure,Closed,2026-10-12,0.0,0
+BR-2026-00295,2026-06-26,2026-06-06,1,1,,Low,Process,Inadequate procedure,Closed,2026-07-22,0.0,0
+BR-2026-00296,2026-06-10,2026-05-02,5,2,,High,System,System limitation,Closed,2026-10-06,0.0,0
+BR-2026-00297,2026-06-13,2026-06-04,3,2,268,Medium,People,Deliberate misconduct,Closed,2026-08-25,19900.0,0
+BR-2026-00298,2026-06-23,2026-03-12,2,2,295,Medium,People,Human error,Closed,2026-09-03,0.0,0
+BR-2026-00299,2026-06-03,2026-05-20,1,4,414,Low,People,Human error,Closed,2026-06-19,0.0,0
+BR-2026-00300,2026-06-22,2026-06-17,1,5,,Low,System,System limitation,Closed,2026-06-25,0.0,0
+BR-2026-00301,2026-06-02,2026-05-30,1,5,510,High,People,Human error,Closed,2026-08-06,0.0,1
+BR-2026-00302,2026-06-02,2026-05-29,5,7,668,Low,People,Lack of training,Closed,2026-06-07,0.0,0
+BR-2026-00303,2026-06-20,2026-05-12,7,7,,High,Third Party,Third-party failure,Closed,2026-07-25,264600.0,0
+BR-2026-00304,2026-06-08,2026-06-02,3,8,733,Medium,People,Deliberate misconduct,Closed,2026-07-28,0.0,0
+BR-2026-00305,2026-06-25,2026-05-23,4,11,953,Low,People,Human error,Closed,2026-07-17,0.0,0
+BR-2026-00306,2026-06-02,2026-06-01,9,11,965,Medium,People,Lack of training,Closed,2026-07-23,0.0,0
+BR-2026-00307,2026-06-24,2026-06-20,4,12,1088,Medium,People,Human error,Closed,2026-07-07,0.0,0
+BR-2026-00308,2026-06-30,2026-06-27,5,12,1072,Low,People,Lack of training,Closed,2026-08-05,0.0,0
+BR-2026-00309,2026-06-08,2026-05-16,3,12,1077,Low,People,Lack of training,Closed,2026-08-19,0.0,0
+BR-2026-00310,2026-07-04,2026-06-23,1,1,,Medium,Third Party,Third-party failure,Closed,2026-10-15,65500.0,0
+BR-2026-00311,2026-07-17,2026-06-18,7,1,168,Low,People,Lack of training,Closed,2026-08-28,0.0,0
+BR-2026-00312,2026-07-05,2026-06-11,1,1,,Low,System,System limitation,Closed,2026-07-25,0.0,0
+BR-2026-00313,2026-07-17,2026-07-17,9,1,,Medium,Process,Inadequate procedure,Closed,2026-08-01,0.0,0
+BR-2026-00314,2026-07-22,2026-07-16,4,2,,Medium,Third Party,Third-party failure,Closed,2026-08-11,74100.0,0
+BR-2026-00315,2026-07-12,2026-06-15,3,4,,Low,System,System limitation,Closed,2026-08-01,0.0,0
+BR-2026-00316,2026-07-18,2026-07-17,5,6,,Low,Third Party,Third-party failure,Closed,2026-08-09,0.0,0
+BR-2026-00317,2026-07-17,2026-06-27,3,8,,Low,System,System limitation,Closed,2026-08-22,0.0,0
+BR-2026-00318,2026-07-29,2026-07-18,4,9,,Low,System,System limitation,Closed,2026-08-25,0.0,0
+BR-2026-00319,2026-07-12,2026-06-27,1,10,820,Low,People,Human error,Closed,2026-07-23,0.0,0
+BR-2026-00320,2026-07-08,2026-06-27,1,10,828,Low,People,Human error,Closed,2026-07-22,0.0,0
+BR-2026-00321,2026-07-02,2026-06-27,3,12,1098,Low,People,Human error,Closed,2026-07-20,0.0,0
+BR-2026-00322,2026-08-01,2026-07-28,3,1,,Low,Process,Inadequate procedure,Closed,2026-08-31,0.0,0
+BR-2026-00323,2026-08-13,2026-07-30,4,1,101,Low,People,Human error,Closed,2026-09-03,0.0,0
+BR-2026-00324,2026-08-31,2026-07-13,1,1,51,Low,People,Human error,Closed,2026-10-20,0.0,0
+BR-2026-00325,2026-08-24,2026-08-10,3,2,286,Low,People,Human error,Closed,2026-09-08,0.0,0
+BR-2026-00326,2026-08-13,2026-07-29,5,2,258,Low,People,Lack of training,Closed,2026-09-18,0.0,0
+BR-2026-00327,2026-08-16,2026-07-27,4,3,356,Medium,People,Inadequate supervision,Closed,2026-10-05,0.0,0
+BR-2026-00328,2026-08-29,2026-08-14,1,4,398,Medium,People,Human error,Closed,2026-11-10,0.0,0
+BR-2026-00329,2026-08-22,2026-07-11,5,4,474,Low,People,Human error,Closed,2026-08-31,0.0,0
+BR-2026-00330,2026-08-16,2026-08-11,1,5,542,Medium,People,Human error,Closed,2026-09-02,88700.0,0
+BR-2026-00331,2026-08-22,2026-08-04,1,7,699,Low,People,Human error,Closed,2026-09-04,1800.0,0
+BR-2026-00332,2026-08-29,2026-08-21,4,8,775,Low,People,Human error,Closed,2026-09-08,0.0,0
+BR-2026-00333,2026-08-16,2026-08-02,4,9,806,Medium,People,Lack of training,Closed,2026-09-04,33700.0,0
+BR-2026-00334,2026-08-09,2026-08-01,5,12,,Medium,System,System limitation,Closed,2026-09-29,0.0,0
+BR-2026-00335,2026-09-28,2026-09-10,4,1,61,High,People,Human error,Closed,2026-11-15,0.0,0
+BR-2026-00336,2026-09-15,2026-08-03,1,1,8,Medium,People,Deliberate misconduct,Closed,2026-10-16,0.0,0
+BR-2026-00337,2026-09-29,2026-09-28,6,1,,Medium,Process,Inadequate procedure,Closed,2026-11-01,15900.0,0
+BR-2026-00338,2026-09-18,2026-09-06,2,2,,Low,Third Party,Third-party failure,Closed,2026-09-22,0.0,0
+BR-2026-00339,2026-09-13,2026-08-28,1,3,,Low,System,System limitation,Closed,2026-09-26,0.0,0
+BR-2026-00340,2026-09-15,2026-09-05,8,4,467,Low,People,Human error,Closed,2026-10-08,0.0,0
+BR-2026-00341,2026-09-09,2026-07-30,9,4,482,Low,People,Human error,Closed,2026-10-03,0.0,0
+BR-2026-00342,2026-09-29,2026-09-08,3,7,,Medium,Third Party,Third-party failure,Closed,2026-10-17,17700.0,0
+BR-2026-00343,2026-09-14,2026-08-30,9,7,,Low,System,System limitation,Closed,2026-09-26,0.0,0
+BR-2026-00344,2026-09-15,2026-09-05,9,8,,Critical,Process,Inadequate procedure,Remediation In Progress,,6623600.0,1
+BR-2026-00345,2026-09-15,2026-09-14,8,10,866,Medium,People,Lack of training,Closed,2026-11-03,0.0,0
+BR-2026-00346,2026-09-14,2026-09-14,7,10,862,Low,People,Human error,Closed,2026-10-14,0.0,0
+BR-2026-00347,2026-09-11,2026-09-03,3,10,830,Medium,People,Human error,Closed,2026-10-06,0.0,0
+BR-2026-00348,2026-09-21,2026-08-17,3,10,816,Medium,People,Lack of training,Closed,2026-10-28,70600.0,0
+BR-2026-00349,2026-09-01,2026-08-26,2,10,,High,Process,Inadequate procedure,Remediation In Progress,,0.0,0
+BR-2026-00350,2026-09-05,2026-08-06,5,10,855,Medium,People,Human error,Closed,2026-09-25,0.0,0
+BR-2026-00351,2026-09-13,2026-09-09,4,10,848,Medium,People,Human error,Closed,2026-10-01,0.0,0
+BR-2026-00352,2026-09-15,2026-08-30,9,11,1055,High,People,Human error,Closed,2026-10-05,468700.0,0
+BR-2026-00353,2026-10-03,2026-09-26,4,1,,High,Third Party,Third-party failure,Closed,2026-11-05,205200.0,0
+BR-2026-00354,2026-10-03,2026-09-30,9,2,242,High,People,Lack of training,Remediation In Progress,,375600.0,0
+BR-2026-00355,2026-10-05,2026-10-03,3,2,,Medium,Third Party,Third-party failure,Closed,2026-10-20,0.0,0
+BR-2026-00356,2026-10-09,2026-10-04,1,3,,Medium,Third Party,Third-party failure,Closed,2026-11-10,155200.0,0
+BR-2026-00357,2026-10-05,2026-10-05,1,3,,Low,System,System limitation,Closed,2026-10-09,0.0,0
+BR-2026-00358,2026-10-10,2026-10-02,3,6,643,Critical,People,Human error,Remediation In Progress,,7925700.0,1
+BR-2026-00359,2026-10-18,2026-10-17,9,8,,Low,Process,Inadequate procedure,Closed,2026-11-10,0.0,0
+BR-2026-00360,2026-10-07,2026-10-06,9,9,807,Medium,People,Human error,Closed,2026-10-22,0.0,0
+BR-2026-00361,2026-10-11,2026-10-09,7,10,,Medium,System,System limitation,Remediation In Progress,,0.0,0
+BR-2026-00362,2026-10-17,2026-10-17,3,10,898,Low,People,Human error,Closed,2026-10-27,0.0,0
+BR-2026-00363,2026-10-18,2026-09-29,8,10,885,Medium,People,Deliberate misconduct,Closed,2026-11-23,0.0,0
+BR-2026-00364,2026-10-01,2026-09-29,9,11,,Medium,Process,Inadequate procedure,Closed,2026-11-19,0.0,0
+BR-2026-00365,2026-10-17,2026-10-08,9,11,,Low,Process,Inadequate procedure,Closed,2026-11-23,0.0,0
+BR-2026-00366,2026-10-31,2026-10-28,8,12,1117,Low,People,Lack of training,Remediation In Progress,,0.0,0
+BR-2026-00367,2026-10-16,2026-09-29,3,12,1076,Low,People,Lack of training,Closed,2026-11-07,0.0,0
+BR-2026-00368,2026-11-24,2026-11-02,5,1,,Medium,Process,Inadequate procedure,Under Investigation,,0.0,0
+BR-2026-00369,2026-11-03,2026-10-26,7,1,178,Critical,People,Human error,Remediation In Progress,,6951200.0,1
+BR-2026-00370,2026-11-02,2026-10-19,1,2,,Medium,System,System limitation,Closed,2026-11-25,58600.0,0
+BR-2026-00371,2026-11-19,2026-11-17,3,3,393,Critical,People,Human error,Under Investigation,,4100500.0,1
+BR-2026-00372,2026-11-03,2026-10-22,1,4,,Low,Process,Inadequate procedure,Closed,2026-11-14,0.0,0
+BR-2026-00373,2026-11-11,2026-10-27,3,4,,Critical,Process,Inadequate procedure,Under Investigation,,1602700.0,1
+BR-2026-00374,2026-11-18,2026-11-09,6,8,,Low,System,System limitation,Under Investigation,,2600.0,0
+BR-2026-00375,2026-11-18,2026-11-14,1,8,767,Low,People,Human error,Under Investigation,,0.0,0
+BR-2026-00376,2026-11-26,2026-11-20,4,9,,Medium,Process,Inadequate procedure,Under Investigation,,0.0,0
+BR-2026-00377,2026-11-07,2026-09-09,2,10,,High,Process,Inadequate procedure,Remediation In Progress,,0.0,1
+BR-2026-00378,2026-11-21,2026-11-21,9,11,,Low,System,System limitation,Under Investigation,,0.0,0
+BR-2026-00379,2026-11-03,2026-10-31,4,13,1146,Medium,People,Human error,Remediation In Progress,,0.0,0

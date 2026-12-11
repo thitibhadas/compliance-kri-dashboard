@@ -1,0 +1,411 @@
+// =====================================================================================
+// measures.dax  -  all DAX measures for the Compliance & KRI Monitoring dashboard
+//
+// HOW TO ADD THEM ALL AT ONCE (Power BI Desktop, 2024 or later)
+//   1. Home > Enter data > name the table  _Measures  > Load   (an empty measure table)
+//   2. Open DAX query view (left bar, 4th icon) > paste this whole file
+//   3. Click "Update model with changes"  -> every MEASURE below is added to _Measures
+//   4. Set display folders / format strings as listed in powerbi/model.md
+//   (You can also run the EVALUATE at the bottom to test the values.)
+//
+// Conventions
+//   - "As Of" measures are point-in-time: they look at the LAST date in the current
+//     filter context (capped at the data cut-off) and ignore the date filter otherwise.
+//   - KRI measures read FactKRISnapshot and always take the LAST snapshot in context,
+//     so a card filtered to "2026" shows Nov-2026, a matrix by month shows each month.
+//   - KRI values are ratio-of-sums: SUM(numerator) / SUM(denominator) * scale_factor.
+//   - BLANK compares as "earliest date" in DAX, so nullable dates are always tested
+//     with ISBLANK() before a "<=" comparison.
+// =====================================================================================
+DEFINE
+
+// ---------- 0. Date helpers ----------------------------------------------------------
+MEASURE '_Measures'[As Of Date] =
+    CALCULATE ( MAX ( DimDate[date] ), KEEPFILTERS ( DimDate[is_data_period] = 1 ) )
+
+MEASURE '_Measures'[As Of Label] =
+    "Data as of " & FORMAT ( [As Of Date], "d mmm yyyy" )
+
+// ---------- 1. KRI scorecard (from FactKRISnapshot) ---------------------------------
+MEASURE '_Measures'[KRI Snapshot Date] =
+    MAX ( FactKRISnapshot[snapshot_date] )
+
+MEASURE '_Measures'[KRI Numerator] =
+    VAR _d = [KRI Snapshot Date]
+    RETURN CALCULATE ( SUM ( FactKRISnapshot[numerator] ), FactKRISnapshot[snapshot_date] = _d )
+
+MEASURE '_Measures'[KRI Denominator] =
+    VAR _d = [KRI Snapshot Date]
+    RETURN CALCULATE ( SUM ( FactKRISnapshot[denominator] ), FactKRISnapshot[snapshot_date] = _d )
+
+MEASURE '_Measures'[KRI Value] =
+    VAR _scale = SELECTEDVALUE ( DimKRI[scale_factor] )
+    RETURN
+        IF ( HASONEVALUE ( DimKRI[kri_key] ), DIVIDE ( [KRI Numerator], [KRI Denominator] ) * _scale )
+
+MEASURE '_Measures'[KRI Green Threshold] = SELECTEDVALUE ( DimKRI[green_threshold] )
+
+MEASURE '_Measures'[KRI Red Threshold] = SELECTEDVALUE ( DimKRI[red_threshold] )
+
+MEASURE '_Measures'[KRI RAG] =
+    VAR _v   = [KRI Value]
+    VAR _g   = [KRI Green Threshold]
+    VAR _r   = [KRI Red Threshold]
+    VAR _dir = SELECTEDVALUE ( DimKRI[direction] )
+    RETURN
+        SWITCH (
+            TRUE (),
+            ISBLANK ( _v ), BLANK (),
+            _dir = "Higher is worse", IF ( _v <= _g, "Green", IF ( _v > _r, "Red", "Amber" ) ),
+            IF ( _v >= _g, "Green", IF ( _v < _r, "Red", "Amber" ) )
+        )
+
+MEASURE '_Measures'[KRI RAG Rank] =
+    SWITCH ( [KRI RAG], "Red", 3, "Amber", 2, "Green", 1 )
+
+MEASURE '_Measures'[KRI RAG Colour] =
+    SWITCH ( [KRI RAG], "Green", "#1E8E3E", "Amber", "#F2A900", "Red", "#D93025", "#E0E0E0" )
+
+MEASURE '_Measures'[KRI RAG Font Colour] =
+    SWITCH ( [KRI RAG], "Amber", "#202124", "Green", "#FFFFFF", "Red", "#FFFFFF", "#5F6368" )
+
+MEASURE '_Measures'[KRI RAG Dot] =
+    IF ( NOT ISBLANK ( [KRI RAG] ), UNICHAR ( 11044 ) )          // ⬤ coloured with [KRI RAG Colour]
+
+MEASURE '_Measures'[KRI Value Display] =
+    VAR _v = [KRI Value]
+    RETURN
+        IF (
+            NOT ISBLANK ( _v ),
+            SWITCH (
+                SELECTEDVALUE ( DimKRI[unit] ),
+                "%",       FORMAT ( _v, "0.0%" ),
+                "days",    FORMAT ( _v, "0.0" ) & " days",
+                "per 100", FORMAT ( _v, "0.00" ),
+                FORMAT ( _v, "0.00" )
+            )
+        )
+
+MEASURE '_Measures'[KRI Prior Month Value] =
+    CALCULATE ( [KRI Value], DATEADD ( DimDate[date], -1, MONTH ) )
+
+MEASURE '_Measures'[KRI MoM Change] =
+    VAR _c = [KRI Value]
+    VAR _p = [KRI Prior Month Value]
+    RETURN IF ( NOT ISBLANK ( _c ) && NOT ISBLANK ( _p ), _c - _p )
+
+MEASURE '_Measures'[KRI MoM Change Display] =
+    VAR _chg = [KRI MoM Change]
+    RETURN
+        IF (
+            NOT ISBLANK ( _chg ),
+            SWITCH (
+                SELECTEDVALUE ( DimKRI[unit] ),
+                "%",    FORMAT ( _chg * 100, "+0.0;-0.0;0.0" ) & " pp",
+                "days", FORMAT ( _chg, "+0.0;-0.0;0.0" ) & " d",
+                FORMAT ( _chg, "+0.00;-0.00;0.00" )
+            )
+        )
+
+MEASURE '_Measures'[KRI Is Worsening] =
+    VAR _chg = [KRI MoM Change]
+    VAR _dir = SELECTEDVALUE ( DimKRI[direction] )
+    RETURN
+        IF ( NOT ISBLANK ( _chg ), IF ( _dir = "Higher is worse", _chg > 0, _chg < 0 ) )
+
+MEASURE '_Measures'[KRI Trend Arrow] =
+    VAR _chg = [KRI MoM Change]
+    RETURN
+        SWITCH ( TRUE (), ISBLANK ( _chg ), BLANK (), _chg > 0, "▲", _chg < 0, "▼", "►" )
+
+MEASURE '_Measures'[KRI Trend Colour] =
+    VAR _w = [KRI Is Worsening]
+    RETURN SWITCH ( TRUE (), ISBLANK ( _w ), "#5F6368", _w, "#D93025", "#1E8E3E" )
+
+MEASURE '_Measures'[KRI 3M Average] =
+    VAR _d   = [KRI Snapshot Date]
+    VAR _win = DATESBETWEEN ( DimDate[date], EOMONTH ( _d, -3 ) + 1, _d )
+    RETURN
+        IF (
+            NOT ISBLANK ( _d ),
+            AVERAGEX (
+                CALCULATETABLE ( VALUES ( FactKRISnapshot[snapshot_date] ), _win ),
+                CALCULATE ( [KRI Value], _win )
+            )
+        )
+
+MEASURE '_Measures'[# KRIs Red] =
+    COUNTROWS ( FILTER ( VALUES ( DimKRI[kri_key] ), [KRI RAG] = "Red" ) ) + 0
+
+MEASURE '_Measures'[# KRIs Amber] =
+    COUNTROWS ( FILTER ( VALUES ( DimKRI[kri_key] ), [KRI RAG] = "Amber" ) ) + 0
+
+MEASURE '_Measures'[# KRIs Green] =
+    COUNTROWS ( FILTER ( VALUES ( DimKRI[kri_key] ), [KRI RAG] = "Green" ) ) + 0
+
+MEASURE '_Measures'[# BU-KRI Cells Red] =        // used on the BU heat-map page subtitle
+    COUNTROWS (
+        FILTER (
+            CROSSJOIN ( VALUES ( DimKRI[kri_key] ), VALUES ( DimBusinessUnit[bu_key] ) ),
+            [KRI RAG] = "Red"
+        )
+    ) + 0
+
+MEASURE '_Measures'[KRI Selected Name] =
+    SELECTEDVALUE ( DimKRI[kri_label], "Select a KRI" )
+
+MEASURE '_Measures'[KRI Headline] =                 // dynamic title for the drill-through page
+    VAR _rag = [KRI RAG]
+    RETURN
+        [KRI Selected Name] & "  |  " & [KRI Value Display]
+            & IF ( NOT ISBLANK ( _rag ), "  (" & _rag & ")" )
+
+// ---------- 2. AML transaction monitoring -------------------------------------------
+MEASURE '_Measures'[Alerts Generated] = COUNTROWS ( FactAMLAlert )
+
+MEASURE '_Measures'[Alerts Closed] =
+    CALCULATE ( COUNTROWS ( FactAMLAlert ), USERELATIONSHIP ( DimDate[date], FactAMLAlert[closed_date] ) )
+
+MEASURE '_Measures'[Alerts Escalated] =
+    CALCULATE ( [Alerts Closed], FactAMLAlert[escalated_flag] = 1 )
+
+MEASURE '_Measures'[Escalation Rate] = DIVIDE ( [Alerts Escalated], [Alerts Closed] )
+
+MEASURE '_Measures'[False Positive Rate] =
+    DIVIDE ( CALCULATE ( [Alerts Closed], FactAMLAlert[disposition] = "Closed - False Positive" ), [Alerts Closed] )
+
+MEASURE '_Measures'[Avg Days to Close] =
+    CALCULATE (
+        AVERAGE ( FactAMLAlert[days_to_close] ),
+        USERELATIONSHIP ( DimDate[date], FactAMLAlert[closed_date] )
+    )
+
+MEASURE '_Measures'[STRs Filed] =
+    CALCULATE ( COUNTROWS ( FactAMLAlert ), USERELATIONSHIP ( DimDate[date], FactAMLAlert[str_filed_date] ) )
+
+MEASURE '_Measures'[STRs Filed Within SLA] =
+    CALCULATE ( [STRs Filed], FactAMLAlert[str_within_sla_flag] = 1 )
+
+MEASURE '_Measures'[STR Timeliness %] = DIVIDE ( [STRs Filed Within SLA], [STRs Filed] )
+
+MEASURE '_Measures'[STR Conversion Rate] = DIVIDE ( [STRs Filed], [Alerts Escalated] )
+
+MEASURE '_Measures'[Open Alerts (As Of)] =
+    VAR _d = [As Of Date]
+    RETURN
+        CALCULATE (
+            COUNTROWS ( FactAMLAlert ),
+            REMOVEFILTERS ( DimDate ),
+            FILTER (
+                ALL ( FactAMLAlert[alert_date], FactAMLAlert[closed_date] ),
+                FactAMLAlert[alert_date] <= _d
+                    && ( ISBLANK ( FactAMLAlert[closed_date] ) || FactAMLAlert[closed_date] > _d )
+            )
+        )
+
+MEASURE '_Measures'[Open Alerts > 30d (As Of)] =
+    VAR _d = [As Of Date]
+    RETURN
+        CALCULATE (
+            COUNTROWS ( FactAMLAlert ),
+            REMOVEFILTERS ( DimDate ),
+            FILTER (
+                ALL ( FactAMLAlert[alert_date], FactAMLAlert[closed_date] ),
+                FactAMLAlert[alert_date] < _d - 30
+                    && ( ISBLANK ( FactAMLAlert[closed_date] ) || FactAMLAlert[closed_date] > _d )
+            )
+        )
+
+MEASURE '_Measures'[Open Alerts (Current)] =        // backlog at data cut-off; pairs with FactAMLAlert[age_bucket]
+    CALCULATE ( COUNTROWS ( FactAMLAlert ), FactAMLAlert[is_open] = 1, REMOVEFILTERS ( DimDate ) )
+
+MEASURE '_Measures'[Aged Backlog % (As Of)] =
+    DIVIDE ( [Open Alerts > 30d (As Of)], [Open Alerts (As Of)] )
+
+MEASURE '_Measures'[Flagged Amount (THB m)] =
+    DIVIDE ( SUM ( FactAMLAlert[transaction_amount_thb] ), 1e6 )
+
+MEASURE '_Measures'[Net Backlog Change] = [Alerts Generated] - [Alerts Closed]
+
+// ---------- 3. Policy breaches ------------------------------------------------------
+MEASURE '_Measures'[Breaches Detected] = COUNTROWS ( FactPolicyBreach )
+
+MEASURE '_Measures'[High/Critical Breaches] =
+    CALCULATE ( [Breaches Detected], FactPolicyBreach[severity] IN { "High", "Critical" } )
+
+MEASURE '_Measures'[Regulator-Reported Breaches] =
+    CALCULATE ( [Breaches Detected], FactPolicyBreach[regulator_reported_flag] = 1 )
+
+MEASURE '_Measures'[Financial Impact (THB)] = SUM ( FactPolicyBreach[financial_impact_thb] )
+
+MEASURE '_Measures'[Avg Days to Resolve] =
+    CALCULATE (
+        AVERAGE ( FactPolicyBreach[days_to_resolve] ),
+        USERELATIONSHIP ( DimDate[date], FactPolicyBreach[resolved_date] )
+    )
+
+MEASURE '_Measures'[Headcount (As Of)] =
+    VAR _d = [As Of Date]
+    RETURN
+        CALCULATE (
+            COUNTROWS ( DimEmployee ),
+            TREATAS ( VALUES ( DimBusinessUnit[bu_key] ), DimEmployee[bu_key] ),
+            DimEmployee[hire_date] <= _d,
+            FILTER (
+                ALL ( DimEmployee[termination_date] ),
+                ISBLANK ( DimEmployee[termination_date] ) || DimEmployee[termination_date] > _d
+            )
+        )
+
+MEASURE '_Measures'[Breaches per 100 Staff] =      // use with a month on the axis / slicer
+    DIVIDE ( [Breaches Detected], [Headcount (As Of)] ) * 100
+
+MEASURE '_Measures'[Open Breaches (As Of)] =
+    VAR _d = [As Of Date]
+    RETURN
+        CALCULATE (
+            COUNTROWS ( FactPolicyBreach ),
+            REMOVEFILTERS ( DimDate ),
+            FILTER (
+                ALL ( FactPolicyBreach[detected_date], FactPolicyBreach[resolved_date] ),
+                FactPolicyBreach[detected_date] <= _d
+                    && ( ISBLANK ( FactPolicyBreach[resolved_date] ) || FactPolicyBreach[resolved_date] > _d )
+            )
+        )
+
+MEASURE '_Measures'[Open Breaches > 60d (As Of)] =
+    VAR _d = [As Of Date]
+    RETURN
+        CALCULATE (
+            COUNTROWS ( FactPolicyBreach ),
+            REMOVEFILTERS ( DimDate ),
+            FILTER (
+                ALL ( FactPolicyBreach[detected_date], FactPolicyBreach[resolved_date] ),
+                FactPolicyBreach[detected_date] < _d - 60
+                    && ( ISBLANK ( FactPolicyBreach[resolved_date] ) || FactPolicyBreach[resolved_date] > _d )
+            )
+        )
+
+MEASURE '_Measures'[Aged Breach % (As Of)] =
+    DIVIDE ( [Open Breaches > 60d (As Of)], [Open Breaches (As Of)] )
+
+MEASURE '_Measures'[Root Cause Cumulative %] =    // Pareto line, axis = FactPolicyBreach[root_cause]
+    VAR _cur = [Breaches Detected]
+    VAR _tbl =
+        ADDCOLUMNS ( ALLSELECTED ( FactPolicyBreach[root_cause] ), "@n", [Breaches Detected] )
+    VAR _cum = SUMX ( FILTER ( _tbl, [@n] >= _cur ), [@n] )
+    VAR _all = SUMX ( _tbl, [@n] )
+    RETURN IF ( NOT ISBLANK ( _cur ), DIVIDE ( _cum, _all ) )
+
+// ---------- 4. Audit findings -------------------------------------------------------
+MEASURE '_Measures'[Findings Issued] = COUNTROWS ( FactAuditFinding )
+
+MEASURE '_Measures'[Findings Closed] =
+    CALCULATE ( COUNTROWS ( FactAuditFinding ), USERELATIONSHIP ( DimDate[date], FactAuditFinding[closed_date] ) )
+
+MEASURE '_Measures'[Findings Closed Late] =
+    CALCULATE ( [Findings Closed], FactAuditFinding[closed_late_flag] = 1 )
+
+MEASURE '_Measures'[Closed Late %] = DIVIDE ( [Findings Closed Late], [Findings Closed] )
+
+MEASURE '_Measures'[Open Findings (As Of)] =
+    VAR _d = [As Of Date]
+    RETURN
+        CALCULATE (
+            COUNTROWS ( FactAuditFinding ),
+            REMOVEFILTERS ( DimDate ),
+            FILTER (
+                ALL ( FactAuditFinding[issued_date], FactAuditFinding[closed_date] ),
+                FactAuditFinding[issued_date] <= _d
+                    && ( ISBLANK ( FactAuditFinding[closed_date] ) || FactAuditFinding[closed_date] > _d )
+            )
+        )
+
+MEASURE '_Measures'[Overdue Findings (As Of)] =
+    VAR _d = [As Of Date]
+    RETURN
+        CALCULATE (
+            COUNTROWS ( FactAuditFinding ),
+            REMOVEFILTERS ( DimDate ),
+            FILTER (
+                ALL ( FactAuditFinding[issued_date], FactAuditFinding[closed_date], FactAuditFinding[current_due_date] ),
+                FactAuditFinding[issued_date] <= _d
+                    && FactAuditFinding[current_due_date] < _d
+                    && ( ISBLANK ( FactAuditFinding[closed_date] ) || FactAuditFinding[closed_date] > _d )
+            )
+        )
+
+MEASURE '_Measures'[Overdue Findings % (As Of)] =
+    DIVIDE ( [Overdue Findings (As Of)], [Open Findings (As Of)] )
+
+MEASURE '_Measures'[High-Rated Overdue (As Of)] =
+    CALCULATE ( [Overdue Findings (As Of)], FactAuditFinding[rating] = "High" )
+
+MEASURE '_Measures'[Avg Extensions per Finding] = AVERAGE ( FactAuditFinding[extension_count] )
+
+// ---------- 5. Mandatory training ---------------------------------------------------
+MEASURE '_Measures'[Assignments Due] = COUNTROWS ( FactTraining )
+
+MEASURE '_Measures'[Completed On Time %] =
+    DIVIDE (
+        CALCULATE ( [Assignments Due], FactTraining[completed_on_time_flag] = 1 ),
+        CALCULATE ( [Assignments Due], ISBLANK ( FactTraining[cancelled_date] ) )
+    )
+
+MEASURE '_Measures'[Training Due 12M (As Of)] =
+    VAR _d = [As Of Date]
+    RETURN
+        CALCULATE (
+            COUNTROWS ( FactTraining ),
+            DATESBETWEEN ( DimDate[date], EDATE ( _d, -12 ) + 1, _d ),
+            FILTER (
+                ALL ( FactTraining[cancelled_date] ),
+                ISBLANK ( FactTraining[cancelled_date] ) || FactTraining[cancelled_date] > _d
+            )
+        )
+
+MEASURE '_Measures'[Training Completed 12M (As Of)] =
+    VAR _d = [As Of Date]
+    RETURN
+        CALCULATE (
+            [Training Due 12M (As Of)],
+            FILTER (
+                ALL ( FactTraining[completed_date] ),
+                NOT ISBLANK ( FactTraining[completed_date] ) && FactTraining[completed_date] <= _d
+            )
+        )
+
+MEASURE '_Measures'[Training Completion % (As Of)] =
+    DIVIDE ( [Training Completed 12M (As Of)], [Training Due 12M (As Of)] )
+
+MEASURE '_Measures'[Overdue Assignments (As Of)] =
+    VAR _d = [As Of Date]
+    RETURN
+        CALCULATE (
+            COUNTROWS ( FactTraining ),
+            REMOVEFILTERS ( DimDate ),
+            FactTraining[due_date] < _d,
+            FILTER (
+                ALL ( FactTraining[completed_date] ),
+                ISBLANK ( FactTraining[completed_date] ) || FactTraining[completed_date] > _d
+            ),
+            FILTER (
+                ALL ( FactTraining[cancelled_date] ),
+                ISBLANK ( FactTraining[cancelled_date] ) || FactTraining[cancelled_date] > _d
+            )
+        )
+
+MEASURE '_Measures'[Avg Training Score] = AVERAGE ( FactTraining[score] )
+
+MEASURE '_Measures'[Training Target] = 0.95
+
+// ---------- quick test: run in DAX query view, compare with docs/expected_values.md ---
+EVALUATE
+SUMMARIZECOLUMNS (
+    DimKRI[kri_code],
+    TREATAS ( { DATE ( 2026, 8, 31 ) }, DimDate[date] ),
+    "KRI Value", [KRI Value],
+    "RAG", [KRI RAG],
+    "MoM", [KRI MoM Change]
+)
+ORDER BY DimKRI[kri_code]

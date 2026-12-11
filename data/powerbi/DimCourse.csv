@@ -1,0 +1,6 @@
+﻿course_key,course_code,course_name,course_area,duration_minutes,audience,due_days
+1,TRN-COC,Code of Conduct & Anti-Corruption Attestation,Conduct,30,All staff,30
+2,TRN-AML,AML/CFT Annual Refresher,AML/CFT,60,All staff,45
+3,TRN-MKT,Market Conduct & Fair Treatment,Market Conduct,45,Front office,60
+4,TRN-PDP,PDPA & Data Privacy Essentials,Data Privacy,40,All staff,45
+5,TRN-SEC,Cyber Security Awareness,Information Security,30,All staff,30

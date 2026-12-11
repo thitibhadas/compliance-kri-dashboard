@@ -1,0 +1,14 @@
+﻿bu_key,bu_code,bu_name,division,region,office_type,planned_headcount
+1,RB-BKK,Retail Banking - Bangkok Metro,Retail Banking,Bangkok,Front Office,180
+2,RB-CEN,Retail Banking - Central & East,Retail Banking,Central,Front Office,70
+3,RB-NTH,Retail Banking - North,Retail Banking,North,Front Office,70
+4,RB-NE,Retail Banking - Northeast,Retail Banking,Northeast,Front Office,80
+5,RB-STH,Retail Banking - South,Retail Banking,South,Front Office,60
+6,SME,SME Banking,Commercial Banking,Bangkok,Front Office,70
+7,CB,Corporate Banking,Commercial Banking,Bangkok,Front Office,50
+8,WM,Wealth Management,Wealth & Investment,Bangkok,Front Office,45
+9,TRS,Treasury & Markets,Wealth & Investment,Bangkok,Front Office,30
+10,HP,Hire Purchase (Auto Loans),Consumer Lending,Nationwide,Front Office,110
+11,OPS,Operations,Operations & Technology,Bangkok,Support Function,90
+12,IT,Technology,Operations & Technology,Bangkok,Support Function,60
+13,CMP,Compliance & AML,Risk & Compliance,Bangkok,Support Function,35
