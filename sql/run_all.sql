@@ -12,8 +12,7 @@
 :r 01_schema.sql
 :r 02_reference_data.sql
 :r 03_load_csv.sql
-EXEC ComplianceKRI.etl.usp_load_csv @path = N'$(DataPath)';
-GO
+:r 03c_run_load_sqlcmd.sql
 :r 04_kri_snapshot.sql
 :r 05_reporting_views.sql
 :r 07_data_quality_checks.sql

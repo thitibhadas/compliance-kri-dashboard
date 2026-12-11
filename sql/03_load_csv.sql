@@ -17,8 +17,8 @@ BEGIN
     SET NOCOUNT ON;
     SET XACT_ABORT ON;
 
-    IF RIGHT(@path, 1) NOT IN (N'\', N'/')
-        SET @path += CASE WHEN CHARINDEX(N'/', @path) > 0 THEN N'/' ELSE N'\' END;
+    IF RIGHT(@path, 1) NOT IN (NCHAR(92), N'/')          -- NCHAR(92) = backslash
+        SET @path += CASE WHEN CHARINDEX(N'/', @path) > 0 THEN N'/' ELSE NCHAR(92) END;
 
     DECLARE @tables TABLE (load_order INT, table_name SYSNAME, file_name NVARCHAR(100));
     INSERT INTO @tables VALUES
