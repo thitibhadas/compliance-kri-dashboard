@@ -12,6 +12,10 @@ SQL transformation, KRI design with risk-appetite thresholds, data-quality testi
 
 ![AML monitoring - August 2026, Power BI](docs/images/aml_monitoring.png)
 
+![Policy breaches - August 2026, Power BI](docs/images/policy_breaches.png)
+
+![Audit findings - August 2026, Power BI](docs/images/audit_findings.png)
+
 ## What the dashboard answers
 
 | Question from management | Where |
