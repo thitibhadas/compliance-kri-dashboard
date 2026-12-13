@@ -10,6 +10,8 @@ SQL transformation, KRI design with risk-appetite thresholds, data-quality testi
 
 ![KRI overview - August 2026, Power BI](docs/images/kri_overview.png)
 
+![AML monitoring - August 2026, Power BI](docs/images/aml_monitoring.png)
+
 ## What the dashboard answers
 
 | Question from management | Where |
