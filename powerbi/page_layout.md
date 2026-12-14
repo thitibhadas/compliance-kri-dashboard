@@ -96,9 +96,9 @@ Interactions: clicking a KRI in #4 filters #5 and #6. Right-click a KRI > **Dril
 | # | Visual | Position | Fields | Notes |
 |---|---|---|---|---|
 | 1 | Gauge | `16, 120, 300, 200` | Value `[Training Completion % (As Of)]`; Target `[Training Target]`; min 0.8, max 1 | |
-| 2 | Cards | `324, 120, 940, 80` | `[Training Due 12M (As Of)]`, `[Overdue Assignments (As Of)]`, `[Completed On Time %]`, `[Avg Training Score]` | |
+| 2 | Cards | `324, 120, 940, 80` | `[Training Due 12M (As Of)]`, `[Overdue Assignments (As Of)]`, `[Completed On Time % 12M]`, `[Avg Training Score]` | |
 | 3 | Line chart "Completion trend" | `324, 208, 940, 250` | X `DimDate[year_month_th]`; Y `[Training Completion % (As Of)]`; Legend `DimBusinessUnit[division]` | Constant line 95%. Annotation "Feb-26: new AML/CFT course" |
-| 4 | Matrix "Course x BU on-time completion" | `16, 466, 840, 242` | Rows `DimBusinessUnit[bu_code]`; Columns `DimCourse[course_code]`; Values `[Completed On Time %]` | Background rules: <90% red, <95% amber, else green |
+| 4 | Matrix "Course x BU on-time completion" | `16, 466, 840, 242` | Rows `DimBusinessUnit[bu_code]`; Columns `DimCourse[course_code]`; Values `[Completed On Time % 12M]` | Background rules: <90% red, <95% amber, else green; Month slicer interaction = Filter |
 | 5 | Bar "Overdue by BU" | `864, 466, 400, 242` | Y `DimBusinessUnit[bu_code]`; X `[Overdue Assignments (As Of)]` | |
 
 ---
@@ -115,7 +115,7 @@ interactions cannot remove, and the trend chart collapses to a single month.
 | 2 | Multi-row card "Definition" | `16, 112, 400, 300` | `DimKRI[definition]`, `numerator_def`, `denominator_def`, `threshold_label`, `kri_owner`, `direction` | |
 | 3 | Line chart "Trend vs appetite" | `424, 112, 840, 300` | X `DimDate[year_month_th]`; Y `[KRI Value]`, `[KRI Green Threshold]`, `[KRI Red Threshold]` | Threshold lines dashed green / red; markers on KRI Value; edit interaction so the Month slicer does not filter it |
 | 4 | Clustered bar "By business unit (selected month)" | `16, 420, 620, 288` | Y `DimBusinessUnit[bu_code]`; X `[KRI Value]` | Bar colour = field value `[KRI RAG Colour]` |
-| 5 | Table "Workings" | `644, 420, 620, 288` | `DimDate[year_month_th]`, `[KRI Numerator]`, `[KRI Denominator]`, `[KRI Value Display]`, `[KRI RAG]` | Lets a reviewer re-perform the calculation |
+| 5 | Table "Workings" | `644, 420, 620, 288` | `DimDate[year_month_th]`, `[KRI Numerator]`, `[KRI Denominator]`, `[KRI Value Display]`, `[KRI RAG]` | Lets a reviewer re-perform the calculation; totals off, newest month first |
 
 ## Optional - Tooltip page "KRI mini trend"
 

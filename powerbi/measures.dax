@@ -352,6 +352,14 @@ MEASURE '_Measures'[Completed On Time %] =
         CALCULATE ( [Assignments Due], ISBLANK ( FactTraining[cancelled_date] ) )
     )
 
+MEASURE '_Measures'[Completed On Time % 12M] =
+    VAR _d = [As Of Date]
+    RETURN
+        CALCULATE (
+            [Completed On Time %],
+            DATESBETWEEN ( DimDate[date], EDATE ( _d, -12 ) + 1, _d )
+        )
+
 MEASURE '_Measures'[Training Due 12M (As Of)] =
     VAR _d = [As Of Date]
     RETURN

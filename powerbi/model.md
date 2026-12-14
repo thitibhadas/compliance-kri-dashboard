@@ -76,7 +76,7 @@ the `Headcount (As Of)` measure uses `TREATAS` to apply the BU filter to employe
 | 4 Audit | Closed Late %, Overdue Findings % (As Of) | `0.0%` |
 | 4 Audit | Avg Extensions per Finding | `0.00` |
 | 5 Training | Assignments Due, Training Due 12M (As Of), Training Completed 12M (As Of), Overdue Assignments (As Of) | `#,0` |
-| 5 Training | Completed On Time %, Training Completion % (As Of), Training Target | `0.0%` |
+| 5 Training | Completed On Time %, Completed On Time % 12M, Training Completion % (As Of), Training Target | `0.0%` |
 | 5 Training | Avg Training Score | `0.0` |
 
 ## Why the model looks like this (talking points for interviews)
