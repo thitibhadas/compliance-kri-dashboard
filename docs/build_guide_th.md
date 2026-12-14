@@ -87,7 +87,7 @@
 
 ---
 
-## ขั้น 4: ใส่ DAX measures ทีเดียว 71 ตัว
+## ขั้น 4: ใส่ DAX measures ทีเดียว 72 ตัว
 
 1. Home > **Enter data** > ตั้งชื่อตาราง `_Measures` > Load (ตารางเปล่าไว้เก็บ measure)
 2. เปิด **DAX query view** (ไอคอนที่ 4 แถบซ้าย)
