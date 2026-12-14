@@ -12,6 +12,16 @@ Positions are `x, y, width, height` in pixels (Format pane > General > Propertie
 - Page-level filter: `DimDate[is_data_period] = 1`.
 - RAG colours: Green `#1E8E3E`, Amber `#F2A900`, Red `#D93025`, no data `#E0E0E0`.
 
+**Build notes (learned while building the reference .pbix)**
+- Charts with 23 months on the X axis and width under ~600 px scroll, because the minimum category width is
+  20 px. Use `DimDate[month_start]` on the axis with X-axis Type = Continuous instead of `year_month_th`.
+- Sort `FactAMLAlert[age_bucket]` by a calculated column built from `age_days`, not from `age_bucket` itself
+  (that creates a circular dependency):
+  `age_bucket_sort = SWITCH(TRUE(), [age_days] <= 7, 1, [age_days] <= 15, 2, [age_days] <= 30, 3, [age_days] <= 60, 4, 5)`
+- Trend charts and full-history tables (BOT tracker, scenario matrix, workings) use Edit interactions = None
+  from the Month slicer; cards, gauges and "selected month" visuals use Filter.
+- In the new Card visual, display units are set per measure: Callout > Apply settings to > (measure) > Value.
+
 ---
 
 ## Page 1 - KRI Overview (executive page)
@@ -95,7 +105,9 @@ Interactions: clicking a KRI in #4 filters #5 and #6. Right-click a KRI > **Dril
 
 ## Page 6 - KRI Detail (drill-through, hidden from navigation)
 
-Drill-through field: `DimKRI[kri_code]` (keep all filters = on).
+Drill-through field: `DimKRI[kri_code]`, **Keep all filters = off**. The month reaches this page through the
+synced Month slicer instead; with Keep all filters on, the month arrives as a drill filter that Edit
+interactions cannot remove, and the trend chart collapses to a single month.
 
 | # | Visual | Position | Fields | Notes |
 |---|---|---|---|---|
