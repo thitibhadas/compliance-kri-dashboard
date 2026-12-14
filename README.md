@@ -116,7 +116,7 @@ Details: [powerbi/model.md](powerbi/model.md).
 │   ├── 07_data_quality_checks.sql automated tests
 │   └── run_all.sql                one-command build with sqlcmd
 ├── powerbi/
-│   ├── measures.dax               71 measures, paste into DAX query view
+│   ├── measures.dax               72 measures, paste into DAX query view
 │   ├── model.md                   relationships, settings, formats
 │   ├── page_layout.md             6 report pages, visual-by-visual spec
 │   └── kri_theme.json             report theme
