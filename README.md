@@ -16,6 +16,10 @@ SQL transformation, KRI design with risk-appetite thresholds, data-quality testi
 
 ![Audit findings - August 2026, Power BI](docs/images/audit_findings.png)
 
+![Mandatory training - August 2026, Power BI](docs/images/training.png)
+
+![KRI detail drill-through - August 2026, Power BI](docs/images/kri_detail.png)
+
 ## What the dashboard answers
 
 | Question from management | Where |
